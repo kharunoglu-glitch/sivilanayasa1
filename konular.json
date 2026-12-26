@@ -1,0 +1,14 @@
+[
+{"id":"haklarim","ad":"Haklarım ve özgürlüklerim","soru":"Kimse bana ne yapamaz, neyi izinsiz yapabilirim?","maddeler":[7,8,9,10,11,12,13,14,16,17,18,19,21,22]},
+{"id":"inanc","ad":"İnanç, kimlik ve kültür","soru":"Laiklik, eşitlik, anadil ve yurttaşlık","maddeler":[2,14,15,62,63,64]},
+{"id":"egitim-saglik","ad":"Eğitim ve sağlık","soru":"Okul, üniversite, hastane ve bütçedeki payları","maddeler":[20,23,25,66,81]},
+{"id":"is-gecim","ad":"İş, geçim ve barınma","soru":"Çalışma, sendika, emeklilik, ev, asgari gelir","maddeler":[18,22,26,27,80,83]},
+{"id":"cevre","ad":"Çevre, hayvanlar ve toprak","soru":"Orman, su, tarım, maden ve hayvan hakları","maddeler":[6,25,28,29,70,76,82,84]},
+{"id":"siyaset-secim","ad":"Siyaset ve seçimler","soru":"Oyum, baraj, partiler ve adaylar","maddeler":[31,32,33,65,69,71,72,73,74,75,76]},
+{"id":"meclis","ad":"Meclis ve kanunlar","soru":"Kanunlar nasıl yapılır, ben nasıl söz söylerim?","maddeler":[5,30,31,33,34,35,36,37,38,39,40]},
+{"id":"hukumet","ad":"Cumhurbaşkanı ve hükümet","soru":"Kim yönetir, kim denetler, kriz olunca ne olur?","maddeler":[41,42,43,44,45,46,47,79]},
+{"id":"adalet","ad":"Mahkemeler ve adalet","soru":"Hâkimler, davalar, jüri ve hak arama","maddeler":[12,13,48,49,50,51,52,53,54,55,56,57,58,59,60,61]},
+{"id":"para","ad":"Vergiler ve devletin parası","soru":"Bütçe, borç, vergi ve denetim","maddeler":[41,68,81,82,85,86]},
+{"id":"devlet-isleri","ad":"Belediye ve devlet daireleri","soru":"Yerel yönetim, memurlar, şikâyet ve kişisel veriler","maddeler":[16,24,68,76,77,78]},
+{"id":"anayasa","ad":"Cumhuriyet ve Anayasa’nın kendisi","soru":"Temel ilkeler, nasıl değişir, ne zaman başlar?","maddeler":[1,2,3,4,5,87,88,89,90,91,92,93,94,95]}
+]

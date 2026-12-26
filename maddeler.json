@@ -1,0 +1,1337 @@
+[
+ {
+  "id": "m1",
+  "no": 1,
+  "baslik": "Devletin şekli",
+  "kisim": "genel",
+  "ozet": "Türkiye Devleti bir cumhuriyettir.",
+  "aciklama": "Ülkeyi yönetenler görevini miras yoluyla değil, seçimle alır.",
+  "metin": [
+   "Türkiye Devleti bir Cumhuriyettir."
+  ]
+ },
+ {
+  "id": "m2",
+  "no": 2,
+  "baslik": "Cumhuriyetin nitelikleri",
+  "kisim": "genel",
+  "ozet": "Türkiye Cumhuriyeti insan haklarına saygılı, demokratik, laik ve sosyal bir hukuk devletidir.",
+  "aciklama": "Devletle ilişkinde inancın değil, hukuk belirleyicidir.",
+  "metin": [
+   "Türkiye Cumhuriyeti, toplumun huzuru, milli dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıçta belirtilen temel ilkelere dayanan, demokratik, laik ve sosyal bir hukuk Devletidir."
+  ]
+ },
+ {
+  "id": "m3",
+  "no": 3,
+  "baslik": "Devletin bütünlüğü, Resmî dili, bayrağı, milli marşı ve başkenti",
+  "kisim": "genel",
+  "ozet": "Ülke ve millet bölünmez bir bütündür; dili Türkçe, bayrağı ay yıldızlı al bayrak, marşı İstiklal Marşı, başkenti Ankara’dır.",
+  "aciklama": "Resmî yazışmalar Türkçe yapılır; bayrak ve marş hepimizin ortak simgesidir.",
+  "metin": [
+   "Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür. Dili Türkçedir.",
+   "Bayrağı, şekli kanununda belirtilen, beyaz ay yıldızlı al bayraktır.",
+   "Milli marşı \"İstiklal Marşı\"dır.",
+   "Başkenti Ankara'dır."
+  ]
+ },
+ {
+  "id": "m4",
+  "no": 4,
+  "baslik": "Değiştirilemeyecek hükümler",
+  "kisim": "genel",
+  "ozet": "İlk üç maddedeki hükümler değiştirilemez, değiştirilmesi önerilemez bile.",
+  "aciklama": "Yeni bir Meclis çoğunluğu, cumhuriyeti veya laikliği kaldırmayı gündeme bile getiremez.",
+  "metin": [
+   "Anayasanın 1 inci maddesindeki Devletin şeklinin Cumhuriyet olduğu hakkındaki hüküm ile, 2 nci maddesindeki Cumhuriyetin nitelikleri ve 3 üncü maddesi hükümleri değiştirilemez ve değiştirilmesi teklif edilemez."
+  ]
+ },
+ {
+  "id": "m5",
+  "no": 5,
+  "baslik": "Egemenlik",
+  "kisim": "genel",
+  "ozet": "Egemenlik milletindir; hiç kimse Anayasa’nın vermediği bir yetkiyi kullanamaz.",
+  "aciklama": "Bir yetkili sana “Ben böyle istiyorum” diyemez; yetkisini Anayasa’dan almak zorundadır.",
+  "metin": [
+   "Egemenlik, kayıtsız şartsız milletindir.",
+   "Millet, egemenliğini, Anayasa'nın koyduğu esaslara göre, yetkili organları aracılığıyla kullanır.",
+   "Hiçbir kimse veya organ, Anayasa'dan kaynaklanmayan bir yetkiyi kullanamaz ve bu tür yetki kullanımları batıldır.",
+   "Cumhuriyet, halkın serbest iradesiyle seçtiği temsilciler aracılığıyla yönetilir. Hiçbir kişi veya kurum bu ilkeyi ortadan kaldırmaya yönelik yetki kullanamaz."
+  ]
+ },
+ {
+  "id": "m6",
+  "no": 6,
+  "baslik": "Devletin Amaç ve Görevleri",
+  "kisim": "genel",
+  "ozet": "Devletin amacı insan onurunu, hakları, barışı, refahı ve çevreyi korumaktır; bunu yaparken şeffaf olmak ve hesap vermek zorundadır.",
+  "aciklama": "Bir bakanlık karar aldığında bunun nedenini açıklaması ve hesabını vermesi beklenir.",
+  "metin": [
+   "Devletin temel amaçları şunlardır: a. İnsan onurunu güvence altına almak, b. İnsan haklarını korumak ve geliştirmek, c. Toplumsal barışı ve huzuru sağlamak, d. Vatandaşların refahını ve mutluluğunu artırmak, e. Çevreyi korumak ve doğal kaynakları gelecek nesiller için muhafaza etmek.",
+   "Devlet, görevlerini yerine getirirken şeffaflık, hesap verebilirlik ve katılımcılık ilkelerine uymakla yükümlüdür ve bu yükümlülükler Anayasal emirdir.",
+   "Devlet, insan onuru, eşitlik ve çoğulculuk ilkelerine dayanır. Hiçbir kişi veya zümreye imtiyaz tanınamaz."
+  ]
+ },
+ {
+  "id": "m7",
+  "no": 7,
+  "baslik": "Hakların Niteliği",
+  "kisim": "haklar",
+  "ozet": "Temel haklar insan onurundan gelir; kimse bu hakları devredemez, bunlardan vazgeçemez.",
+  "aciklama": "Bir sözleşmeye “temel haklarımdan vazgeçiyorum” diye imza atsan bile bu hakların sende kalır.",
+  "metin": [
+   "Temel hak ve özgürlükler devredilemez, vazgeçilemez ve insan onuruna dayanır.",
+   "Herkes, Anayasa’da tanınan hak ve özgürlüklere sahiptir ve bu haklar dokunulmazdır."
+  ]
+ },
+ {
+  "id": "m8",
+  "no": 8,
+  "baslik": "Hakların Sınırlandırılması",
+  "kisim": "haklar",
+  "ozet": "Haklar ancak kanunla, Anayasa’da yazılı nedenlerle ve ölçülü biçimde sınırlanabilir; çekirdek haklara savaşta bile dokunulamaz.",
+  "aciklama": "“Kamu yararı” demek hakkını kısıtlamaya tek başına yetmez; siyasi görüşün farklı diye sözün engellenemez.",
+  "metin": [
+   "Temel hak ve özgürlükler ancak kanunla, ilgili hakkı düzenleyen anayasal hükümde açıkça öngörülmüş meşru sınırlama nedenlerine dayanılarak sınırlanabilir. Genel kamu yararı tek başına herhangi bir temel hakka müdahale gerekçesi oluşturmaz. Demokratik toplum düzeninde zorunlu olmayan sınırlamalar yapılamaz; bir kanunun varlığı tek başına müdahaleyi haklı kılmaz. Bu hüküm, dördüncü fıkrada düzenlenen ifade özgürlüğüne özgü sınırlama şartlarını genişletmek veya üçüncü fıkrada güvence altına alınan çekirdek haklara müdahale etmek için kullanılamaz.",
+   "Sınırlamalar ölçülülük, gereklilik ve orantılılık ilkelerine tabi olup, insan onurunu zedeleyemez ve hakların özüne dokunamaz. Bu ilkeye aykırı hiçbir sınırlama geçerli değildir.",
+   "Yaşam hakkı, işkence yasağı, düşünce ve vicdan özgürlüğü ile suç ve cezaların kanuniliğine ilişkin çekirdek güvencelere hiçbir koşulda dokunulamaz. İfade özgürlüğünün özü de dokunulmazdır. Bu güvenceler olağanüstü hal, seferberlik ve savaş hali dahil her durumda geçerlidir.",
+   "İfade özgürlüğüne müdahale ancak başkalarının haklarına yönelik somut bir ihlali veya doğrudan şiddet tehdidini önlemek için, açıkça kanunda öngörülmüş, zorunlu, ölçülü ve bağımsız yargı kararına dayanan istisnai tedbirlerle mümkündür. Kamu yararı veya siyasi görüş ayrılığı tek başına sınırlama gerekçesi olamaz."
+  ]
+ },
+ {
+  "id": "m9",
+  "no": 9,
+  "baslik": "Hakların Kötüye Kullanılması Yasağı",
+  "kisim": "haklar",
+  "ozet": "Anayasa’nın hiçbir maddesi, hakları yok etmek için bahane olarak kullanılamaz.",
+  "aciklama": "Bir kurum, bir maddeyi öne sürerek başka bir maddedeki hakkını elinden alamaz.",
+  "metin": [
+   "Anayasa’da yer alan hiçbir hüküm, Anayasa’da tanınan hak ve özgürlükleri ortadan kaldırma veya Anayasa’da belirtilen ilkelerin kötüye kullanılmasına olanak sağlayacak şekilde yorumlanamaz veya bu amaçla kullanılamaz."
+  ]
+ },
+ {
+  "id": "m10",
+  "no": 10,
+  "baslik": "Yaşam Hakkı",
+  "kisim": "haklar",
+  "ozet": "Herkesin yaşama hakkı vardır ve ölüm cezası hiçbir koşulda getirilemez.",
+  "aciklama": "Hangi suç işlenmiş olursa olsun mahkeme ölüm cezası veremez.",
+  "metin": [
+   "Herkes, yaşama hakkına sahiptir.",
+   "Yaşam hakkı, insan onurunun temel bir gereğidir ve dokunulmazdır.",
+   "Ölüm cezası yasaktır ve hiçbir koşulda ihdas edilemez."
+  ]
+ },
+ {
+  "id": "m11",
+  "no": 11,
+  "baslik": "Kişi Dokunulmazlığı",
+  "kisim": "haklar",
+  "ozet": "Kimseye işkence edilemez ve kimseye rızası olmadan tıbbi müdahale yapılamaz.",
+  "aciklama": "Ameliyat olacaksan önce bilgilendirilirsin; özgürce onay vermeden müdahale yapılamaz.",
+  "metin": [
+   "Hiç kimse, insan onuruyla bağdaşmayan işkenceye, eziyete veya insanlık dışı muameleye tabi tutulamaz. Bu tür eylemler mutlak olarak yasaktır ve failleri yargılanır.",
+   "Herkesin vücut bütünlüğüne ve ruhsal sağlığına dokunulamaz.",
+   "Tıbbi müdahaleler, kişinin özgür ve aydınlatılmış rızası olmadan yapılamaz."
+  ]
+ },
+ {
+  "id": "m12",
+  "no": 12,
+  "baslik": "Güvenlik Hakkı ve Özgürlük",
+  "kisim": "haklar",
+  "ozet": "Yakalanan kişi en geç 48 saat içinde hâkim önüne çıkarılır; bu süre hiçbir gerekçeyle uzatılamaz.",
+  "aciklama": "Gözaltına alınırsan avukatınla hemen görüşebilirsin; 48 saatte hâkim önüne çıkarılmazsan serbest bırakılırsın.",
+  "metin": [
+   "Herkesin kişi güvenliği ve özgürlüğü hakkı vardır.",
+   "Kimse, kanunda açıkça belirtilen hukuki neden ve usuller dışında özgürlüğünden yoksun bırakılamaz. Yakalama, gözaltı ve tutuklama keyfî biçimde uygulanamaz.",
+   "Yakalanan kişi mümkün olan en kısa sürede, her halde fiilen özgürlüğünden yoksun bırakıldığı andan itibaren en geç kırk sekiz saat içinde bağımsız hâkim önüne çıkarılır; aksi halde derhal serbest bırakılır. Nakil, tatil, toplu suç, olağanüstü hal, seferberlik ve savaş hali dahil hiçbir gerekçeyle bu süre uzatılamaz. Aynı olay ve aynı delillerle yeniden yakalama veya gözaltına alma yoluyla süre aşılamaz.",
+   "Yakalanan, gözaltına alınan veya tutuklanan kişiye özgürlüğünün kısıtlanmasının sebepleri, isnat edilen fiil ve hakları, anladığı dilde derhal bildirilir. Kişi avukatıyla derhal ve gizli olarak görüşebilir, gerektiğinde ücretsiz hukuki yardım alabilir; susma ve kendisini suçlayıcı beyanda bulunmama hakkına sahiptir. Kişinin belirlediği yakınına derhal haber verilmesi sağlanır.",
+   "Tutuklama istisnai bir koruma tedbiridir; ancak kuvvetli suç şüphesini gösteren somut deliller, kaçma veya delilleri karartma riski ve daha hafif tedbirlerin yetersizliği gerekçelendirilerek bağımsız hâkim kararıyla uygulanabilir. Tutukluluk yargılama öncesi cezalandırma aracı olarak kullanılamaz. Tutukluluğun gerekliliği ve ölçülülüğü en geç otuz günde bir bağımsız yargı tarafından yeniden incelenir. Suç türlerine göre azami toplam tutukluluk süreleri kanunla belirlenir.",
+   "Herkes, özgürlüğünün kısıtlanmasının hukuka uygunluğunu süratle bağımsız mahkemeye inceletme, hukuka aykırılık halinde derhal serbest bırakılma ve hukuka aykırı özgürlük kısıtlaması nedeniyle uğradığı zararın Devletçe tazmin edilmesini isteme hakkına sahiptir. Sorumluların hukuki sorumluluğu saklıdır."
+  ]
+ },
+ {
+  "id": "m13",
+  "no": 13,
+  "baslik": "Kanunsuz Suç ve Ceza Olmaz",
+  "kisim": "haklar",
+  "ozet": "Yapıldığı gün suç sayılmayan bir eyleme sonradan ceza verilemez; suçu kesinleşene kadar herkes suçsuz sayılır.",
+  "aciklama": "Hakkında dava açılması seni suçlu yapmaz; hukuka aykırı yolla toplanan delil de aleyhine kullanılamaz.",
+  "metin": [
+   "Kimse, işlendiği zaman yürürlükte bulunan kanunun suç saymadığı bir fiilden dolayı cezalandırılamaz.",
+   "Suç ve ceza hükümleri aleyhe geçmişe yürütülemez. Hiç kimse fiilin işlendiği tarihte öngörülenden daha ağır cezaya mahkûm edilemez. Sonradan yürürlüğe giren lehe ceza hükmü uygulanır.",
+   "Herkes, bağımsız ve tarafsız, kanunla kurulmuş mahkemede makul sürede adil yargılanma, savunma yapma ve etkili kanun yollarına başvurma hakkına sahiptir. Kişi, suçluluğu kesinleşmiş yargı kararıyla belirleninceye kadar suçsuz sayılır.",
+   "Hukuka aykırı yollarla elde edilen deliller yargılamada kullanılamaz. Hiç kimse kendisini suçlayıcı beyanda bulunmaya veya delil göstermeye zorlanamaz."
+  ]
+ },
+ {
+  "id": "m14",
+  "no": 14,
+  "baslik": "Eşitlik ve Ayrımcılık Yasağı",
+  "kisim": "haklar",
+  "ozet": "Herkes kanun önünde eşittir, ayrımcılık yasaktır ve devlet korunmaya ihtiyacı olan gruplar için özel önlem alabilir.",
+  "aciklama": "Cinsiyetin, yaşın veya engelin nedeniyle ayrımcılığa uğrarsan hukuki yola başvurup tazminat isteyebilirsin.",
+  "metin": [
+   "Herkes, insan onurunun gereği olarak kanun önünde eşittir ve ayrımcılığa uğramadan kanunların eşit koruyuculuğundan yararlanma hakkına sahiptir.",
+   "Hiç kimseye; cinsiyet, cinsel yönelim, etnik köken, ırk, dil, din, inanç, siyasi görüş, felsefi inanç, mezhep, yaş, engellilik, cinsel kimlik, medeni durum veya başka herhangi bir kişisel veya sosyal durum temelinde ayrımcılık yapılamaz veya teşvik edilemez.",
+   "Devlet, herkesin fiilen eşitliğini sağlamakla yükümlüdür. Bu amaçla, kadınlar, engelliler, çocuklar, yaşlılar ve diğer özel korunmaya muhtaç gruplar için pozitif ayrımcılık niteliğinde tedbirler alabilir. Bu tedbirler eşitlik ilkesine aykırı yorumlanamaz.",
+   "Ayrımcılığa maruz kalan kişilerin hukuki yollara başvurma ve tazminat talep etme hakları güvence altındadır. Ayrımcılıkla mücadele amacıyla bağımsız denetim mekanizmaları kurulur ve faaliyetleri kesintisiz devam eder."
+  ]
+ },
+ {
+  "id": "m15",
+  "no": 15,
+  "baslik": "Din ve Vicdan Özgürlüğü",
+  "kisim": "haklar",
+  "ozet": "Herkes inanmakta ve inanmamakta özgürdür; devlet bütün inançlara eşit mesafede durur ve ibadet hizmetlerini bütçeden finanse etmez.",
+  "aciklama": "Çocuğunun din eğitimi senin talebine bağlıdır; ibadethanenin giderlerini vergiler değil, inanç topluluğu karşılar.",
+  "metin": [
+   "Herkes, düşünce, vicdan ve din özgürlüğüne sahiptir.",
+   "Her ne sebeple olursa olsun kimse, dinî veya inançlarına göre ibadet etmeye, dinî ayin ve törenlere katılmaya veya katılmamaya zorlanamaz. Bu hak dokunulmazdır.",
+   "Dinî inanç ve kanaatlerinden dolayı kınanamaz ve suçlanamaz.",
+   "Din eğitimi ve öğretimi, kişilerin kendi isteklerine, küçüklerin ise kanuni temsilcilerinin taleplerine bağlıdır.",
+   "Devlet, tüm inanç gruplarına eşit mesafede durur ve laiklik ilkesine uygun davranır. İnançsızlık da bu kapsamda korunur. Bu ilkenin ihlali söz konusu olamaz.",
+   "İnanç Özgürlüğü ve Eşitlik Kurulu, yürütmeden bağımsız ve tarafsız bir koordinasyon ve denetim kurumudur. Kurum hiçbir dinin, mezhebin ya da inancın öğretisini belirleyemez, dinî yorum veya tavsiye makamı olarak faaliyet gösteremez; inanç topluluklarının hukuka uygun mali ve idari faaliyetlerini eşit ölçütlerle denetler.",
+   "İbadet hizmetleri, din görevlilerinin ücretleri ve ibadethanelerin ibadet amacıyla işletilmesi, ilgili inanç topluluklarının gönüllü bağışları ve hukuka uygun kendi kaynaklarıyla karşılanır. Devlet, hiçbir inanç topluluğunun ibadet hizmetlerini genel kamu bütçesinden finanse etmez.",
+   "Kurumun karar veren bağımsız denetim kurulunun üyeleri, Türkiye Büyük Millet Meclisi tarafından üye tam sayısının beşte üçüyle seçilir. Üyeler yedi yıl görev yapar, yeniden seçilemez; kurul başkanını kendi üyeleri arasından belirler. Farklı inanç toplulukları ve inançsızlar eşit koşullarda, bağlayıcı karar yetkisi olmayan danışma mekanizmasına katılırlar. Madde 67’deki kademeli yenileme, yedek üyelik ve seçimde uzlaşma sağlanamaması halinde uygulanacak usul geçerlidir.",
+   "Kurumun çalışmaları, mali denetimi ve danışma usulleri kanunla düzenlenir; faaliyet ve denetim sonuçları kamuoyuna açıklanır."
+  ]
+ },
+ {
+  "id": "m16",
+  "no": 16,
+  "baslik": "Özel Hayatın Gizliliği ve Kişisel Verilerin Korunması",
+  "kisim": "haklar",
+  "ozet": "Özel hayat, konut ve haberleşme gizlidir; evine girmek veya seni izlemek için kural olarak hâkim kararı gerekir.",
+  "aciklama": "Telefonun, yalnızca gazeteci olduğun veya siyasi görüşün farklı olduğu için dinlenemez.",
+  "metin": [
+   "Herkesin özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkı vardır. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.",
+   "Kişisel veriler, ancak kanunda belirtilen hallerde veya kişinin açık rızasıyla işlenebilir. Kişisel verilerin korunması, işlenmesi ve aktarılması bağımsız bir otorite tarafından denetlenir.",
+   "Bağımsız Kişisel Verileri Koruma Otoritesi (KVKK Otoritesi): a. Bu otorite, kişisel verilerin korunması hakkını güvence altına almakla görevlidir. b. Otorite, TBMM tarafından üye tam sayısının beşte üç çoğunluğuyla seçilen, 7 yıl görev yapan ve yeniden seçilemeyen tamamen bağımsız üyelerden oluşur. Bu bağımsızlık esastır ve hiçbir şekilde ihlal edilemez. c. Otoritenin görevleri arasında veri işleme süreçlerini denetlemek, idari yaptırımlar uygulamak, bireysel başvuruları karara bağlamak, veri güvenliği standartlarını belirlemek ve kamuoyunu bilinçlendirmek yer alır. d. Otoritenin kararları yargı denetimine açıktır. e. Kişisel verilerin işlenmesi sonucunda elde edilen ekonomik değerler, kamu yararı gözetilerek ve şeffaf bir şekilde yönetilir.",
+   "Konut dokunulmazlığı ve haberleşmenin gizliliği esastır. Kamu makamlarınca konuta girilmesi, arama yapılması, el koyma, haberleşmenin izlenmesi veya gizliliğine müdahale; ancak somut, ciddi bir hukuki nedenin varlığı halinde, kanuna dayanan, belirli kişi, konu, kapsam ve süre ile sınırlı, zorunlu ve ölçülü gerekçeli bağımsız hâkim kararıyla mümkündür. Ayrım gözetmeyen kitlesel gözetim yasaktır; siyasi görüş, gazetecilik faaliyeti, din veya inanç tek başına izleme nedeni olamaz.",
+   "Yalnızca yakın ve ciddi yaşamsal tehlike gibi gecikmesi telafisi imkânsız zarar doğuracak dar istisnai hallerde, kanunun açıkça yetkilendirdiği makamın yazılı ve gerekçeli kararıyla zorunlu acil müdahale yapılabilir. Müdahale en geç yirmi dört saat içinde bağımsız hâkim onayına sunulur ve bu süre içinde onaylanmazsa derhal sona erer. Hukuka aykırı olarak elde edilen bilgi ve deliller kullanılamaz; kanunun öngördüğü usulle imha edilir. Etkili yargı denetimi ve tazminat hakkı saklıdır."
+  ]
+ },
+ {
+  "id": "m17",
+  "no": 17,
+  "baslik": "Yerleşme ve Seyahat Özgürlüğü",
+  "kisim": "haklar",
+  "ozet": "Herkes istediği yere yerleşebilir ve seyahat edebilir; bu özgürlük ancak kanunla, dar nedenlerle ve geçici olarak sınırlanabilir.",
+  "aciklama": "Hakkındaki bir soruşturma yüzünden seyahatin kısıtlanacaksa buna ancak hâkim, belirli bir süre için karar verebilir.",
+  "metin": [
+   "Herkes, yerleşme ve seyahat özgürlüğüne sahiptir.",
+   "Yerleşme ve seyahat özgürlüğü yalnızca kanunla ve Madde 8’deki şartlara uygun olarak; suç soruşturması veya kovuşturmasının zorunlu kıldığı somut ve bireyselleştirilmiş tedbirlerin alınması, bulaşıcı hastalığın yayılmasının önlenmesi veya yaşam ve beden bütünlüğüne yönelik yakın ve ciddi tehlikenin giderilmesi amacıyla, gerekli ve ölçülü süreyle sınırlanabilir. Suç soruşturması veya kovuşturması nedeniyle kişiye uygulanan sınırlama bağımsız hâkim kararına tabidir. Diğer sınırlamalar da bağımsız yargı denetimine açıktır. Keyfî veya süresiz engelleme ve kısıtlama yasaktır."
+  ]
+ },
+ {
+  "id": "m18",
+  "no": 18,
+  "baslik": "Mülkiyet Hakkı",
+  "kisim": "haklar",
+  "ozet": "Herkesin mülkiyet hakkı vardır; devlet bir mülkü ancak kamu yararı için ve gerçek bedelini peşin ödeyerek kamulaştırabilir.",
+  "aciklama": "Evinin yerinden yol geçecekse devlet önce evin gerçek bedelini peşin ödemek zorundadır.",
+  "metin": [
+   "Herkes mülkiyet hakkına sahiptir.",
+   "Mülkiyet hakkı ancak kanunla, somut ve meşru kamu yararının gerektirdiği hallerde, Madde 8’deki gereklilik ve ölçülülük güvencelerine uygun olarak sınırlanabilir. Soyut kamu yararı iddiası tek başına yeterli değildir.",
+   "Kamulaştırma, kamu yararı amacıyla ve gerçek karşılığı peşin ödenmek suretiyle yapılır. Bu şartlara uyulmadan yapılan kamulaştırmalar hükümsüzdür."
+  ]
+ },
+ {
+  "id": "m19",
+  "no": 19,
+  "baslik": "İfade ve Basın Özgürlüğü",
+  "kisim": "haklar",
+  "ozet": "Herkes düşüncesini açıklayabilir, basına sansür uygulanamaz ve internete erişim temel bir haktır.",
+  "aciklama": "Hükümeti eleştiren bir yazı paylaşabilirsin; bir siteye erişim ancak istisnai hallerde ve yargı kararıyla engellenebilir.",
+  "metin": [
+   "Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hürriyetine sahiptir.",
+   "Bu hürriyet, resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini kapsar.",
+   "Basın hürdür ve sansür edilemez. Sansür kesinlikle yasaktır.",
+   "Radyo, televizyon, sinema gibi yayın araçları da bu hükümlere tabidir.",
+   "İnternet, bir iletişim özgürlüğü platformudur ve internet erişimi temel bir hak olarak güvence altına alınır. Erişim engelleme ancak Madde 8’de ifade özgürlüğü için belirlenen dar ve istisnai koşullarda, bağımsız yargı kararıyla ve ölçülü şekilde uygulanabilir."
+  ]
+ },
+ {
+  "id": "m20",
+  "no": 20,
+  "baslik": "Bilim ve Sanat Özgürlüğü",
+  "kisim": "haklar",
+  "ozet": "Herkes bilim ve sanatla özgürce uğraşabilir, araştırma yapabilir ve sonuçlarını yayabilir.",
+  "aciklama": "Üniversitede tartışmalı bir konuyu araştırabilir, sonuçlarını yayımlayabilirsin.",
+  "metin": [
+   "Herkes, bilim ve sanatı serbestçe öğrenme, öğretme, açıklama, yayma ve bu alanda her türlü araştırma yapma hakkına sahiptir. Bu özgürlükler güvence altındadır."
+  ]
+ },
+ {
+  "id": "m21",
+  "no": 21,
+  "baslik": "Toplantı ve Gösteri Yürüyüşü Hakkı",
+  "kisim": "haklar",
+  "ozet": "Silahsız ve saldırısız olmak koşuluyla herkes izin almadan toplanabilir; bir gösteriyi yasaklamak son çaredir ve hâkim kararı gerektirir.",
+  "aciklama": "Mahallendeki parkın kapatılmasına karşı, önceden izin almadan barışçıl bir yürüyüş düzenleyebilirsin.",
+  "metin": [
+   "Herkes, önceden izin almaksızın silahsız ve saldırısız toplantı ve gösteri yürüyüşü düzenleme hakkına sahiptir.",
+   "Bu hak, yalnızca şiddetin veya başkalarının yaşamına ve beden bütünlüğüne yönelik somut, yakın ve ciddi tehlikenin önlenmesi amacıyla, kanunla ve Madde 8’deki gereklilik, ölçülülük ve hakların özü güvencelerine uygun olarak sınırlanabilir. Toplantı veya gösterinin yasaklanması son çaredir ve gerekçeli bağımsız hâkim kararına bağlıdır. Fiilen gerçekleşen şiddete veya yakın yaşamsal tehlikeye karşı kanunun izin verdiği zorunlu ve ölçülü müdahale saklıdır; bu hüküm barışçıl toplantının keyfî biçimde engellenmesi için kullanılamaz."
+  ]
+ },
+ {
+  "id": "m22",
+  "no": 22,
+  "baslik": "Dernek Kurma, Sendika Kurma ve Üye Olma Hakkı",
+  "kisim": "haklar",
+  "ozet": "Herkes izin almadan dernek kurabilir, sendikaya girip çıkabilir; bir derneğin faaliyeti ancak şiddet nedeniyle ve hâkim kararıyla durdurulabilir.",
+  "aciklama": "İşyerinde sendikaya girmek de girmemek de senin kararındır; kimse seni zorlayamaz.",
+  "metin": [
+   "Herkes, önceden izin almaksızın dernek kurma hakkına sahiptir.",
+   "Sendika kurma, bunlara üye olma ve üyelikten ayrılma hakları güvence altındadır.",
+   "Hiç kimse bir derneğe veya sendikaya üye olmaya ya da üye kalmaya zorlanamaz. Bu haklara keyfî müdahale yasaktır.",
+   "Dernek ve sendikaların faaliyetleri ancak şiddete başvurduklarının veya doğrudan şiddeti teşvik ettiklerinin somut delillerle ortaya konulduğu hallerde; kanunla, Madde 8’deki zorunluluk ve ölçülülük ilkelerine uygun, gerekçeli bağımsız hâkim kararıyla durdurulabilir. Barışçıl görüş açıklaması, örgütlenme, üyelik ve sendikal faaliyet tek başına müdahale nedeni olamaz."
+  ]
+ },
+ {
+  "id": "m23",
+  "no": 23,
+  "baslik": "Eğitim Hakkı",
+  "kisim": "haklar",
+  "ozet": "Eğitim lise sonuna kadar zorunlu ve devlet okulunda ücretsizdir; üniversiteler yönetimini kendi seçer ve YÖK kaldırılır.",
+  "aciklama": "Çocuğun lise bitene kadar devlet okulunda ücretsiz okur.",
+  "metin": [
+   "Herkes eğitim ve öğrenim hakkına sahiptir.",
+   "İlköğretim ve ortaöğretim, mesleki eğitim dahil lise sonuna kadar zorunlu olup devlet okullarında ücretsizdir. Bu yükümlülük devlete aittir.",
+   "Devlet, her düzeyde eğitimde fırsat eşitliğini sağlamakla yükümlüdür.",
+   "Devlet ve vakıf üniversitelerinin bilimsel, pedagojik ve idari özerkliği güvence altındadır. Üniversiteler kendi akademik organları aracılığıyla yönetimlerini seçer. Yükseköğretim Kurulu kaldırılır. Akademik özerkliğe müdahale edilemez; bağımsız kalite güvencesi ve şeffaf mali denetim kanunla düzenlenir."
+  ]
+ },
+ {
+  "id": "m24",
+  "no": 24,
+  "baslik": "İdare Karşısında Hak Arama ve Kamu Denetçiliği",
+  "kisim": "haklar",
+  "ozet": "Devletin işlemlerinden mağdur olan herkes Kamu Denetçiliği’ne ücretsiz başvurabilir; idare gerekçeli yanıt vermek zorundadır.",
+  "aciklama": "Bir kamu kurumunun işlemi seni mağdur ettiyse avukat tutmadan Kamu Denetçiliği’ne başvurabilirsin.",
+  "metin": [
+   "Herkes, idare karşısında haklarını arama ve idari işlemler ile eylemlerden kaynaklanan mağduriyetlerin giderilmesi için bağımsız ve tarafsız bir kuruma başvurma hakkına sahiptir.",
+   "Kamu Denetçiliği Kurumu (Ombudsmanlık): a. Kurum, idarenin işleyişiyle ilgili şikayetleri incelemek ve idari işlemlerde hukuka uygunluk, hakkaniyet ve insan haklarına saygı ilkelerini gözetmekle görevli bağımsız bir kurumdur. b. Kurul üyeleri, TBMM tarafından üye tam sayısının beşte üçüyle seçilen, yedi yıl görev yapan ve yeniden seçilemeyen uzman ve tarafsız kişilerden oluşur. Kamu Denetçisi kurulun kendi üyeleri arasından seçilir. Kurumun bağımsızlığı kesindir. c. Kuruma yapılan başvurular ücretsizdir. d. Kurum, incelemeleri sonucunda idareye tavsiye kararları veya önerilerde bulunabilir. e. İlgili idareler, bu kararlara makul süre içinde ve gerekçeli olarak yanıt vermek zorundadır. Yanıt verme yükümlülüğü mutlaktır. f. Kurum yıllık faaliyet raporlarını kamuoyuna açıklar."
+  ]
+ },
+ {
+  "id": "m25",
+  "no": 25,
+  "baslik": "Sağlık Hakkı",
+  "kisim": "haklar",
+  "ozet": "Temel sağlık hizmeti, ödeme gücüne bakılmaksızın herkese ücretsizdir; özel sağlık kuruluşları da denetim altında çalışabilir.",
+  "aciklama": "Hastalandığında, paran olmasa da tıbben gerekli temel sağlık hizmetine ulaşabilmen gerekir.",
+  "metin": [
+   "Herkes sağlıklı ve dengeli bir çevrede yaşama hakkına sahiptir.",
+   "Devlet, herkesin beden ve ruh sağlığını güvence altına almakla; ödeme gücüne bakılmaksızın tıbben gerekli temel sağlık hizmetlerine ücretsiz ve ulaşılabilir erişimi sağlamakla yükümlüdür.",
+   "Kamu ve özel sağlık kuruluşlarının birlikte faaliyet göstermesi mümkündür. Temel sağlık güvencesi dışında kalan hizmetler için denetimli özel sağlık ve sigorta seçenekleri bulunabilir. Sağlık kuruluşları, sigorta sistemi ve hizmet kalitesi bağımsız denetime tabidir."
+  ]
+ },
+ {
+  "id": "m26",
+  "no": 26,
+  "baslik": "Çalışma Hakkı ve Sendikal Haklar",
+  "kisim": "haklar",
+  "ozet": "Herkesin adil koşullarda çalışma hakkı vardır; grev, toplu sözleşme ve sendika güvence altındadır.",
+  "aciklama": "Greve çıktığında hakkın ancak yaşam ve sağlık için zorunlu asgari hizmetler nedeniyle sınırlanabilir.",
+  "metin": [
+   "Herkes adil koşullarda çalışma hakkına sahiptir. Angarya kesinlikle yasaktır.",
+   "Çalışanların grev hakkı, toplu sözleşme hakkı ve sendikalara üye olma hakları güvence altındadır.",
+   "Devlet, işsizliği önleyici tedbirler alır ve istihdamı artırıcı politikalar geliştirir.",
+   "Grev hakkı yalnızca yaşamın ve sağlığın korunması için zorunlu asgari hizmetlerin sürdürülmesi amacıyla, kanunla ve Madde 8’deki ilkeler uyarınca gereken kapsam ve süreyle sınırlanabilir. Grevin özü ortadan kaldırılamaz; sınırlama bağımsız yargı denetimine açıktır."
+  ]
+ },
+ {
+  "id": "m27",
+  "no": 27,
+  "baslik": "Barınma ve Sosyal Güvenlik Hakkı",
+  "kisim": "haklar",
+  "ozet": "Herkesin güvenli barınma ve sosyal güvenlik hakkı vardır; devlet dar gelirliler için konut olanaklarını artırır.",
+  "aciklama": "İşini kaybedersen veya hastalanırsan devletin seni sosyal güvenlikle koruması gerekir.",
+  "metin": [
+   "Herkes, temel insan onuruna uygun bir yaşam sürmesi için yeterli ve güvenli barınma hakkına sahiptir.",
+   "Devlet, dar gelirliler ve konut ihtiyacı olanlar için barınma olanaklarını artırır. Bu, devletin sosyal bir görevidir.",
+   "Herkes, sosyal güvenlik hakkına sahiptir. Devlet, hastalık, yaşlılık, işsizlik ve diğer sosyal risklere karşı güvence altına almakla yükümlüdür."
+  ]
+ },
+ {
+  "id": "m28",
+  "no": 28,
+  "baslik": "Çevre Hakkı",
+  "kisim": "haklar",
+  "ozet": "Yirmi yıl içinde ülkenin en az yüzde 33’ü orman, en az yüzde 15’i etkin doğal koruma alanı olur; orman oranı sonra azaltılamaz.",
+  "aciklama": "Yaşadığın yerin yakınındaki ormanın alanı kâğıt üzerinde sınıf değiştirilerek küçültülemez.",
+  "metin": [
+   "Herkes, sağlıklı ve dengeli bir çevrede yaşama hakkına sahiptir.",
+   "Çevreyi geliştirmek, çevre sağlığını korumak ve çevre kirliliğini önlemek Devletin ve vatandaşların ödevidir. Bu, Anayasal bir ödevdir.",
+   "Biyoçeşitliliğin ve doğal kaynakların korunması, gelecek nesillere aktarılması temel ilkedir.",
+   "Devlet, mevcut orman varlığının net olarak azalmasını önler. Bu Anayasanın yürürlüğe girmesinden itibaren en geç yirmi yıl içinde ülke karasal yüzölçümünün en az yüzde otuz üçü (%33) orman alanı olarak korunur. Bu oran sağlandıktan sonra anayasal alt sınır artırılabilir; azaltılamaz ve azaltılması teklif dahi edilemez. Ormanların niteliğinin, doğal çeşitliliğinin ve verimli orman varlığının korunması ve artırılması esastır. Ormanlaştırma amaç ve uygulamaları nitelikli tarım arazileri, meralar, doğal bozkırlar, sulak alanlar ve diğer özgün ekosistemlere zarar veremez.",
+   "Doğal sitler, sulak alanlar, bozkırlar, kıyılar ve diğer ekosistemler ayrı anayasal koruma altındadır. En geç yirmi yıl içinde ülke karasal yüzölçümünün en az yüzde on beşi (%15) etkin ve yasal doğal koruma alanı statüsüne kavuşturulur. Mevcut koruma alanlarının alanı ve ekolojik niteliği geriletilemez; hedefin sağlanmasından sonra bu asgari oran korunur. Doğal koruma statülerinin birbiriyle örtüştüğü yüzeyler aynı kategoride yalnızca bir kez sayılır. Orman, tarım ve mera ile doğal koruma statülerinin örtüşebileceği gözetilir; oranlar birbirine eklenerek hesaplanmaz. Korunan alanlarda yapılaşma ve insan müdahalesi doğal varlıkların korunması amacıyla kanunla sınırlandırılır.",
+   "Orman, tarım, mera ve doğal koruma alanlarına ilişkin Madde 28 ve 84’teki oranların ölçümü tek ve şeffaf ulusal karasal yüzölçümü esası, nesnel bilimsel ölçütler ve bağımsız denetimle yapılır. Başlangıç envanteri, yirmi yıllık uygulama planı, ilerleme ve nitelik göstergeleri kamuya açıklanır; idari veya istatistiksel yeniden sınıflandırma yoluyla anayasal koruma hükümleri dolanılamaz."
+  ]
+ },
+ {
+  "id": "m29",
+  "no": 29,
+  "baslik": "Hayvan Hakları",
+  "kisim": "haklar",
+  "ozet": "Hayvanlar hissedebilen canlılardır; onlara işkence ve kötü muamele yasaktır, devlet onları korur.",
+  "aciklama": "Bir hayvana kötü davranıldığını görürsen bu, yalnızca ayıp değil, Anayasa’nın yasakladığı bir davranıştır.",
+  "metin": [
+   "Devlet, hayvanların doğal yaşam ortamlarının korunması, işkence ve kötü muamele görmelerinin engellenmesi ve refahlarının sağlanması için gerekli yasal ve idari tedbirleri almakla yükümlüdür.",
+   "Hayvanlar, hissedebilen canlılar olarak tanınır ve hakları kanunla güvence altına alınır. Hayvanlara yönelik işkence ve kötü muamele mutlak olarak yasaktır."
+  ]
+ },
+ {
+  "id": "m30",
+  "no": 30,
+  "baslik": "Yasama Yetkisi",
+  "kisim": "yasama",
+  "ozet": "Kanunu yalnızca Meclis yapar ve bu yetkisini kimseye devredemez.",
+  "aciklama": "Uyman gereken kanunları tek bir kişi değil, seçtiğin milletvekilleri yapar.",
+  "metin": [
+   "Yasama yetkisi, Türk Milleti adına Türkiye Büyük Millet Meclisi’ne (TBMM) aittir.",
+   "Bu yetki devredilemez ve hiçbir organ veya kişiye bırakılamaz."
+  ]
+ },
+ {
+  "id": "m31",
+  "no": 31,
+  "baslik": "Türkiye Büyük Millet Meclisi (TBMM)",
+  "kisim": "yasama",
+  "ozet": "Meclis 500 milletvekilinden oluşur ve dört yılda bir seçilir; seçimin yenilenmesi gerekirse 60 gün içinde sandığa gidilir.",
+  "aciklama": "18 yaşını doldurduğunda oy kullanırsın; Meclis kilitlenip seçim yenilenirse en geç 60 günde yeniden oy verirsin.",
+  "metin": [
+   "TBMM, 500 milletvekilinden oluşur.",
+   "Milletvekili seçimleri; genel, eşit, gizli oy, tek dereceli, açık sayım ve döküm esasına göre yapılır.",
+   "Seçimler serbest, dürüst ve Bağımsız Seçim Kurulu gözetiminde yürütülür. Kurul olağan seçim itirazlarında nihai mercidir; Madde 69’da belirtilen sınırlı anayasal denetim yolu saklıdır.",
+   "Milletvekillerinin seçim dönemi dört yıldır. Bu Anayasanın seçimlerin yenilenmesine ilişkin hükümleri saklıdır.",
+   "On sekiz yaşını dolduran her Türkiye Cumhuriyeti vatandaşı eşit seçme hakkına sahiptir. Milletvekili adaylığı için öngörülen eğitim, vatandaşlık süresi ve ikamet şartları oy hakkına uygulanmaz. Oy hakkının bireysel olarak sınırlandırılması ancak kanunda açıkça öngörülmüş, istisnai ve ölçülü nedenlerle bağımsız yargı kararıyla mümkündür.",
+   "Milletvekilliğinde ölüm, kesin yargı kararıyla milletvekilliğinin sona ermesi, istifa veya diğer hukuki nedenlerle toplam on (üye tam sayısının yüzde ikisi) koltuk boşaldığında, boşalan bütün koltuklar için ilgili seçim çevrelerinde aynı gün, en geç doksan gün içinde ara seçim yapılır. Normal genel seçime altı ay veya daha az kalmışsa ara seçim yapılmaz. Boş üyelikler, Anayasada öngörülen üye tam sayısına bağlı karar yeter sayılarını değiştirmez. Ara seçimde kazanılan üyelik Madde 33 gereğince tam bir seçim dönemi sayılır; ara seçimle gelen üye mevcut yasama döneminin kalan kısmını tamamlar.",
+   "Bu Anayasada öngörülen sebeplerle milletvekili seçimlerinin yenilenmesi halinde, seçim yenileme nedeninin doğduğu tarihten itibaren en geç altmış gün içinde genel seçim yapılır. Seçimlerin yenilenmesi, Anayasada belirtilen nedenin gerçekleşmesiyle başka bir karar veya onay aranmaksızın zorunlu hale gelir; yenileme geri alınamaz. Daha sonra bütçenin kabul edilmesi veya hükümetin kurulması seçimlerin yapılmasını engellemez. Bağımsız Seçim Kurulu seçim takvimini gecikmeksizin ilan eder. Seçim yenileme sebebi doğduktan sonra aynı yasama dönemi için Madde 41 veya 44 uyarınca başka bir yenileme sebebinin gerçekleşmesi, ayrı bir milletvekili genel seçimi doğurmaz ve ilk seçim takvimini yeniden başlatmaz veya uzatmaz. Yeni TBMM’nin ilk toplantısıyla Madde 41 ve 44’te düzenlenen, henüz yerine getirilmemiş anayasal yükümlülüklere ilişkin yeni süreler başlar. Madde 46’daki fiili imkânsızlığa ilişkin sınırlı seçim ertelemesi hükümleri saklıdır. Seçimlerin yenilenmesi kararı veya anayasal sürenin sona ermesi mevcut TBMM’nin ve TBMM Başkanının görevini kendiliğinden sona erdirmez; yeni TBMM’nin ilk toplantısına kadar Meclis, hükümetin ve kamu hizmetlerinin sürekliliği için zorunlu yasama, bütçe, denetim, olağanüstü hal ve savaş kararları dahil anayasal görevlerini yerine getirir. Meclisin sürekliliği ve seçimlerin yenilenmesi, seçim döneminin hesabını veya anayasal karar yeter sayılarını değiştirmez. Mevcut hükümetin geçici görev ve yetki sınırları Madde 44’e tabidir.",
+   "Bağımsız Seçim Kurulu milletvekili genel seçimlerinin ülke genelindeki sonuçlarını oy verme gününü izleyen en geç on ikinci gün ilan eder. Yeni TBMM, sonuçların ilanını izleyen üçüncü gün ve her halde oy verme gününü izleyen en geç on beşinci gün, ayrıca çağrıya gerek olmaksızın ilk toplantısını yapar. Tek tek milletvekilliklerine ilişkin itiraz veya incelemeler ilk toplantıyı geciktirmez; hakkında kesinleşmiş seçim sonucu bulunan üyeler görevlerine başlar. Madde 69’da seçim sonuçlarına ilişkin bağımsız anayasal yargı denetimi saklıdır. Bu takvim olağan, yenilenen ve ilk geçiş seçimleri için geçerlidir."
+  ]
+ },
+ {
+  "id": "m32",
+  "no": 32,
+  "baslik": "Seçim Sistemi",
+  "kisim": "yasama",
+  "ozet": "Seçim barajı yüzde 3’ü geçemez; seçim bölgelerinin sınırını siyasetçiler değil, bağımsız bir kurul çizer.",
+  "aciklama": "Oy verdiğin küçük parti yüzde 3’ü geçerse oyun barajda kaybolmaz.",
+  "metin": [
+   "Milletvekilleri, temsilde adalet ve yönetimde istikrar ilkelerine uygun olarak daraltılmış seçim çevrelerinden seçilir. Seçim çevreleri bağımsız ve tarafsız Bağımsız Seçim Kurulu tarafından nesnel ölçütlerle belirlenir; sınırları siyasi çıkar doğrultusunda değiştirilemez. Seçim sisteminin ayrıntıları kanunla düzenlenir.",
+   "Seçim barajı, temsilde adaleti engellemeyecek şekilde, %3'ü geçemez. Bu oran, aşılması mümkün olmayan bir sınırdır."
+  ]
+ },
+ {
+  "id": "m33",
+  "no": 33,
+  "baslik": "Milletvekili Seçilebilme Şartları",
+  "kisim": "yasama",
+  "ozet": "Adaylar 21-70 yaş arasında ve en az lise mezunu olmalıdır; en fazla dört kez seçilebilir, başka partiye geçen vekilliğini kaybeder.",
+  "aciklama": "Oy verdiğin milletvekili partisinden ayrılıp bağımsız kalabilir, ama dönem içinde başka bir partiye geçemez.",
+  "metin": [
+   "Milletvekili seçilebilmek için aşağıdaki şartlar aranır: a. En az 15 yıldır Türkiye Cumhuriyeti vatandaşı olmak ve Türkiye’de en az 15 yıl ikamet etmiş olmak. b. Adaylık tarihinde 21 yaşını doldurmuş ve 70 yaşını geçmemiş olmak. c. En az lise mezunu olmak. d. Kısıtlı olmamak. e. Yüz kızartıcı suçlardan veya terör suçlarından kesinleşmiş mahkûmiyeti bulunmamak. f. Kamu hizmetlerinden yasaklı olmamak.",
+   "Hiç kimse milletvekilliğine toplam dörtten fazla seçilemez. Milletvekilliği seçim dönemi dört yıldır.",
+   "Kesinleşmiş her milletvekili seçimi bir dönem sayılır. Görev süresi tamamlanmasa, Meclis feshedilse, seçimler yenilense veya kişi görevinden ayrılmış olsa dahi bu dönem tam olarak hesaba katılır. Birbirini izlemeyen seçim dönemleri de toplam dört dönem sınırına dahildir. Dört kez seçilen kişi tekrar aday olamaz.",
+   "Seçilen milletvekili görev süresinde 70 yaşını aşsa dahi dönemini tamamlayabilir. Bu maddede belirtilen adaylık şartları, yurt dışı seçim çevrelerini temsil eden milletvekilleri dahil bütün milletvekilleri için geçerlidir.",
+   "Bir siyasi parti adına seçilen milletvekili, özgür iradesiyle partiden ayrılabilir veya parti üyeliğinin sona ermesi halinde bağımsız olarak görevini sürdürebilir. Parti yönetiminin ihraç işlemi, vekilin parti grubuna aykırı oy kullanması veya siyasi görüş ayrılığı milletvekilliğinin düşmesine neden olmaz. Partili statüden bağımsız statüye bir seçim döneminde yalnızca bir kez geçilebilir; bu kişi dönem sonuna kadar bağımsız kalır ve seçildiği partiye dahi yeniden üye olamaz.",
+   "Milletvekili seçildiği parti dışında mevcut veya sonradan kurulan herhangi bir siyasi partiye üye olursa, ya da bağımsız statüde iken herhangi bir partiye üye olursa milletvekilliği bu maddede öngörülen kesin Anayasa Mahkemesi kararıyla sona erer. Bağımsız seçilen milletvekilleri dönem boyunca hiçbir siyasi partiye üye olamaz. Siyasi düşünce ve oy özgürlüğü, yeni demokratik siyasi oluşumları savunma ve bağımsız faaliyet yürütme hakları saklıdır. Hiçbir parti yönetimi ya da siyasi makam tek başına milletvekilliğini sona erdiremez.",
+   "Milletvekilinin seçildiği siyasi partinin kapatılması, feshi veya başka bir partiyle birleşerek hukuki kişiliğinin sona ermesi nedeniyle parti üyeliğinin iradesi dışında sona ermesi milletvekilliğini düşürmez. Böyle bir milletvekili dönem sonuna kadar bağımsız olarak görevine devam eder; birleşme, fesih veya kapanma yoluyla başka bir partiye otomatik üyelik tanınamaz. Seçime girdiği partinin hukuki kimliği değişmeden sürüyorsa, sırf o partinin birleşmeye katılması nedeniyle o partiden seçilmiş milletvekilinin statüsü değişmez. Bu hüküm yeni veya mevcut başka bir partiye üyeliği, dolaylı parti transferini veya dönem içinde yeniden partileşmeyi mümkün kılan bir istisna olarak yorumlanamaz. Kişisel suçlar ve diğer hukuki sorumluluklar saklıdır.",
+   "Parti üyeliği yasağının ihlali nedeniyle milletvekilliğinin sona ermesine, TBMM Başkanının veya en az elli milletvekilinin somut delile dayanan gerekçeli başvurusu üzerine, savunma hakkını güvence altına alarak Anayasa Mahkemesi Genel Kurulu karar verir. Mahkeme başvurudan itibaren en geç otuz gün içinde kesin karar verir. Başvuru tek başına milletvekilliğini veya oy hakkını sona erdirmez. Madde 31’deki boş üyelik ve ara seçim hükümleri ancak kesin karar sonrasında uygulanır."
+  ]
+ },
+ {
+  "id": "m34",
+  "no": 34,
+  "baslik": "Milletvekili Dokunulmazlığı ve Yasama Sorumluluğu",
+  "kisim": "yasama",
+  "ozet": "Milletvekili Meclis’teki sözünden sorumlu tutulamaz, ama suç işlerse siyasi izin gerekmeden soruşturulur; tutuklanmasına beş kişilik Yargıtay heyeti karar verir.",
+  "aciklama": "Milletvekilin suç işlediği iddia edilirse savcı, Meclis’ten izin almadan soruşturma açabilir.",
+  "metin": [
+   "Milletvekilleri, yasama faaliyetleri kapsamındaki oy ve sözlerinden dolayı sorumlu tutulamaz.",
+   "Milletvekillerinin görevleriyle ilgili suçları Madde 54 uyarınca Yüce Divan’da, kişisel suçları olağan mahkemelerde yargılanır. Kişisel suçlara ilişkin siyasi dokunulmazlık yoktur.",
+   "Kişisel suçlarda bağımsız savcılık, herhangi bir siyasi makamın iznine gerek olmaksızın soruşturma yapabilir. Arama, tutuklama ve diğer zorlayıcı tedbirler bağımsız hâkim kararına tabidir.",
+   "Görevle bağlantılı suçlarda soruşturma bağımsız savcılarca yürütülür. Yeterli delil bulunması halinde Yüce Divan’da yargılama açılmasına, davanın esasını görecek heyetten ayrı, bağımsız bir yargı heyeti karar verir. Hiçbir siyasi makam soruşturmayı engelleyemez.",
+   "Milletvekillerinin ve Madde 54 kapsamındaki diğer seçilmiş veya atanmış anayasal makam sahiplerinin görevini fiilen engelleyen koruma tedbirlerinde, siyasi amaçlı ve dayanaksız müdahalelere karşı özel yargısal güvenceler ve hızlı itiraz yolları sağlanır. Soruşturma, ön inceleme, heyetin kesintisiz çalışma düzeni ve diğer uygulama usulleri kanunla düzenlenir. Cumhurbaşkanının ve milletvekillerinin tutuklanmasına, konutu terk etmeme tedbirine ve anayasal görevlerinin fiilen yürütülmesini engelleyen diğer koruma tedbirlerine, suçüstü dahil her durumda, yalnızca bağımsız ve tarafsız Yargıtay üyeleri arasından dosyaya özgü şeffaf kura ile belirlenen beş üyeli heyet karar verebilir. Kanun bu heyet güvencesine istisna getiremez. Madde 43’ün on üçüncü fıkrası uyarınca ağır ve kasıtlı anayasal ihlal nedeniyle Anayasa Mahkemesi Genel Kurulunca verilen geçici görevden uzaklaştırma kararı, ceza muhakemesi koruma tedbiri niteliğinde değildir; bu ayrı anayasal usul saklıdır. Heyetin gecikmeksizin ve kesintisiz görev yapabilecek biçimde oluşturulması, savunma hakkının etkin kullanılması ve dosyaya süresinde erişim güvence altına alınır; yakalamanın başlangıcından itibaren Madde 12’deki kırk sekiz saatlik kesin hâkim önüne çıkarılma süresi hiçbir gerekçeyle aşılamaz. Suçüstünde kanuni şartları varsa derhal yakalama yapılabilir; bu durum tutuklama veya diğer belirtilen koruma tedbirleri için beş üyeli heyet şartını kaldırmaz. Yakalanan kişi hakkında kırk sekiz saat içinde yetkili heyetin hukuka uygun bir tutuklama kararı bulunmadığında kişi derhal serbest bırakılır; soruşturma ve kovuşturma bundan etkilenmez. Tutuklama ve Cumhurbaşkanlığı veya milletvekilliği görevinin fiilen yapılmasını engelleyen koruma tedbirleri somut delillerle gerekçelendirilmeli, daha hafif tedbirlerin neden yetersiz olduğu açıklanmalıdır. Cumhurbaşkanı, milletvekili veya müdafileri Anayasa Mahkemesine itiraz edebilir; Mahkeme itirazı başvuru tarihinden itibaren en geç yedi gün içinde kesin karara bağlar. Madde 12’deki en geç otuz günde bir yeniden inceleme, savunma ve tazminat hakları aynen geçerlidir. Bu güvence siyasi dokunulmazlık veya soruşturma için siyasi izin anlamına gelmez.",
+   "Cumhurbaşkanı, Başbakan, bakanlar ve milletvekilleri göreve başlarken, görev süresince düzenli olarak ve görevden ayrılırken mal varlıklarını, ticari hisselerini ve ekonomik çıkarlarını beyan ederler. Beyanlar bağımsız denetime tabi olur ve kişisel verilerin korunması gözetilerek kamuoyuna açıklanır. Görev süresince ticari işletme veya şirketlerin aktif yönetimini üstlenemezler. Çıkar çatışmasını önleyecek ve ilgili kamusal kararlara katılımı sınırlayacak bağlayıcı kurallar kanunla düzenlenir.",
+   "Bakanlar, Meclis içinden veya dışından atanmış olmalarına bakılmaksızın, görevleri süresince ticari şirketlerdeki yönetim kurulu üyeliği, yöneticilik, temsil, danışmanlık ve diğer sorumluluk gerektiren görevlerinden ayrılırlar. Ticari ilişkileri ve mal varlıkları göreve girişte, görevleri boyunca düzenli olarak ve ayrılırken bağımsız denetime tabi tutulur. Kişisel ekonomik menfaatlerin kamusal kararları etkilemesini önleyen sıkı çıkar çatışması kuralları kanunla düzenlenir."
+  ]
+ },
+ {
+  "id": "m35",
+  "no": 35,
+  "baslik": "Milletvekili Yemin Töreni",
+  "kisim": "yasama",
+  "ozet": "Milletvekilleri göreve başlarken Anayasa’nın sonundaki yemini eder.",
+  "aciklama": "Seçtiğin milletvekili, hiçbir çıkar grubunun emrinde olmadan çalışacağına yemin eder.",
+  "metin": [
+   "Milletvekilleri, göreve başlarken bu Anayasanın Ek I’inde yer alan milletvekili yeminini ederler. Yemin töreninin usulü kanunla düzenlenir. Bu yemin, Anayasal bağlılık beyanıdır."
+  ]
+ },
+ {
+  "id": "m36",
+  "no": 36,
+  "baslik": "Meclis Başkanı ve Divan",
+  "kisim": "yasama",
+  "ozet": "Meclis kendi başkanını seçer; başkan seçilince partisinden ayrılır ve tarafsız davranır.",
+  "aciklama": "Meclis Başkanı kendi eski partisini değil, bütün milletvekillerini eşit gözetmek zorundadır.",
+  "metin": [
+   "TBMM, üyeleri arasından bir Meclis Başkanı seçer.",
+   "Meclis Başkanı, tarafsız olarak görevini yapar ve seçilmesiyle birlikte partisiyle ilişiği kesilir. Tarafsızlık ilkesi kesindir.",
+   "Meclis, ayrıca üyeleri arasından bir Divan (Başkanlık Divanı) seçer."
+  ]
+ },
+ {
+  "id": "m37",
+  "no": 37,
+  "baslik": "Meclis İçtüzüğü",
+  "kisim": "yasama",
+  "ozet": "Kanunlar en az 251 oyla kabul edilir; Meclis’teki oylar açıktır ve kimin ne oy verdiğini herkes görebilir.",
+  "aciklama": "Milletvekilinin bir kanuna evet mi hayır mı dediğini öğrenebilirsin.",
+  "metin": [
+   "TBMM, çalışmalarını kendi belirlediği İçtüzüğe göre yürütür.",
+   "İçtüzük hükümleri, siyasi partilere eşit temsil imkânı sağlamalı ve çoğunluğun azınlık haklarını kısıtlamasını engellemelidir. Bu ilke, İçtüzük için bağlayıcıdır.",
+   "Siyasi partiler TBMM’de en az on beş milletvekiline sahip olmaları halinde siyasi parti grubu kurabilirler. Grup kuramayan siyasi partilerin ve bağımsız milletvekillerinin anayasal temsil, görüş açıklama ve yasama denetimine katılma hakları korunur.",
+   "TBMM olağan toplantılarını üye tam sayısının salt çoğunluğunun katılımıyla yapar. Olağan kanunların kabulü, üye tam sayısının salt çoğunluğuyla (500 üyede en az 251 kabul oyu) mümkündür. Gündelik ve usule ilişkin kararlar, bu toplantı yeter sayısı sağlanmak kaydıyla katılanların çoğunluğuyla alınabilir. Bu Anayasanın özel karar ve seçim çoğunlukları saklıdır.",
+   "TBMM oylamalarında açık, isim bazında kayıtlı ve kamuya erişilebilir oy esastır. Yalnızca Cumhurbaşkanı, TBMM Başkanı, Anayasa Mahkemesi üyeleri ve bağımsız anayasal kurumların kişisel üyelikleri gibi anayasal makamlara kişi seçilmesi için gizli oy kullanılır; hükümet kurma yahut yapıcı güvensizlik oyu gibi program ve siyasi sorumlulukla ilgili oylamalar bu istisna kapsamında değildir. Kanun, bütçe, anayasa değişikliği, yönetim ve denetim kararları ile savaş ve askerî görevlendirme kararları açık oylanır. Hiçbir içtüzük veya kanun bu istisnayı genişletemez."
+  ]
+ },
+ {
+  "id": "m38",
+  "no": 38,
+  "baslik": "Kanun Teklif Etme ve Kanunlaşma",
+  "kisim": "yasama",
+  "ozet": "Her kanun teklifi en az 10 gün halkın görüşüne açılır; 500 bin seçmen imzayla kendi kanun teklifini Meclis’e sunabilir.",
+  "aciklama": "İşini etkileyecek bir kanun teklifini okuyup yazılı görüş gönderebilir, bir teklif için imza verebilirsin.",
+  "metin": [
+   "Kanun teklif etme yetkisi milletvekillerine aittir; vatandaşların bu maddede düzenlenen doğrudan kanun teklifi hakkı saklıdır.",
+   "Hükümet de kanun tasarısı sunabilir.",
+   "Meclis’e sunulan her kanun teklifi, en az 10 gün süreyle kamu istişaresine açılır.",
+   "Bu süreçte her vatandaş, sivil toplum kuruluşu ve meslek örgütü yazılı görüş bildirebilir. Resmî danışma mekanizmalarında temsilci olarak yer alacak kuruluşlar için üyelerin demokratik temsili, şeffaf yönetim ve finansman gibi nesnel, ayrımcı olmayan şartlar kanunla belirlenir. Hiçbir sivil toplum kuruluşunun veto hakkı yoktur.",
+   "Gelen görüşler ilgili komisyon tarafından dikkate alınır ve Meclis raporunda yayımlanır. İstişare süreci zorunludur.",
+   "Kabul edilen kanunlar Cumhurbaşkanına gönderilir. Cumhurbaşkanı, teslim aldığı tarihten itibaren en geç on beş gün içinde kanunu yayımlar veya gerekçeli olarak bir kez TBMM’ye iade eder. Süre içinde iki işlemden biri yapılmazsa TBMM Başkanı kanunun Resmî Gazete’de yayımlanmasını sağlar.",
+   "TBMM iade edilen kanunu, ilgili özel anayasal çoğunluklar saklı kalmak üzere, üye tam sayısının salt çoğunluğuyla (500 üyede en az 251 oy) yeniden kabul edebilir. Cumhurbaşkanı yeniden kabul edilen kanunu ikinci kez iade edemez; teslimden itibaren en geç on beş gün içinde yayımlar veya anayasal denetim için Anayasa Mahkemesine başvurur. Başvurunun süresinde yapılmaması veya yayımlama yükümlülüğünün yerine getirilmemesi halinde TBMM Başkanı yayımlamayı sağlar. Süresinde yapılan anayasal denetim başvurusu öncelikle incelenir; Anayasaya aykırı bulunan hükümler yayımlanamaz, Anayasaya uygun bulunan kanunun yayımlanması zorunludur. Mahkeme kararı sonrası yayımlama da geciktirilemez.",
+   "Olağanüstü hal döneminde, yalnızca ilan edilen olağanüstü halin nedenleriyle doğrudan ilgili, gecikmesi ciddi zarar doğurabilecek ve geçici nitelikte olan tedbirler için TBMM üye tam sayısının beşte üçüyle (500 üyede en az 300 oy) kamu istişaresi süresini kısaltabilir. Kararın gerekçesi ve teklif kamuoyuna açıklanır. Olağan, kalıcı veya olağanüstü halle ilgisiz düzenlemeler bu istisnadan yararlanamaz. Anayasa değişikliklerinde Madde 90’daki istişare süresi kısaltılamaz.",
+   "En az beş yüz bin (500.000) seçmenin bağımsız seçim denetimi altında doğrulanmış imzasıyla vatandaşlar kanun teklifi sunabilir. Teklifin doğrulanmasından sonra en geç altı ay içinde TBMM tarafından zorunlu kamu istişaresine açılması, gerekçeli olarak görüşülmesi ve açık oylamaya sunulması gerekir. Teklifin kabulü zorunlu değildir. Bu girişim hakkı anayasa değişiklikleri için Madde 89’da öngörülen teklif ve kabul usulünün yerine geçmez; kabul edilmiş kanunların imzayla halkoylamasına götürülmesi yetkisi doğurmaz.",
+   "Ağır ve somut bir ekonomik krizin gecikmeye tahammülü olmayan sonuçlarının önlenmesi için, olağan dönemde TBMM üye tam sayısının beşte üçüyle (500 üyede en az 300 oy) on günlük kamu istişaresi süresini kısaltabilir ve doğrudan krizin sonuçlarına ilişkin, gerekçeli, açıkça belirli süreli geçici ekonomik kanunları kabul edebilir. Bu istisna kalıcı veya ilgisiz düzenlemeler için kullanılamaz; OHAL ilanı, kanun hükmünde kararname çıkarma, temel hakları askıya alma veya Madde 8 güvencelerini aşma yetkisi vermez. Alınan tedbirler bağımsız yargı denetimine ve TBMM’nin sürekli denetimine tabidir."
+  ]
+ },
+ {
+  "id": "m39",
+  "no": 39,
+  "baslik": "Uluslararası Anlaşmalar",
+  "kisim": "yasama",
+  "ozet": "Uluslararası anlaşmaları Meclis onaylar; insan hakları sözleşmesinden çekilmek için Meclis’te en az 375 oy gerekir.",
+  "aciklama": "Seni koruyan bir insan hakları sözleşmesinden tek bir kişinin kararıyla çıkılamaz.",
+  "metin": [
+   "Türkiye Cumhuriyeti adına yapılacak uluslararası anlaşmaların onaylanması yetkisi TBMM'ye aittir.",
+   "Usulüne göre yürürlüğe konulmuş milletlerarası anlaşmalar kanun hükmündedir ve Anayasaya aykırı olamaz. Temel hak ve özgürlüklere ilişkin usulüne uygun yürürlüğe konulmuş uluslararası sözleşmelerle kanunların çatışmasında, insan haklarını daha güçlü koruyan hüküm uygulanır; sözleşme kanundan daha güçlü koruma sağlıyorsa önceliklidir. Anayasanın üstünlüğü ve daha güçlü iç hukuk güvenceleri korunur.",
+   "Temel hak ve özgürlüklere ilişkin uluslararası sözleşmelerden çekilme ancak Anayasa Mahkemesinin çekilmenin anayasal hak ve güvencelerle bağdaştığına ilişkin ön denetiminden sonra, TBMM üye tam sayısının dörtte üçüyle (500 üyede en az 375 oy) açık oylamada alınan kararla ve uluslararası yükümlülüklere uygun biçimde mümkündür. Hükümet veya Cumhurbaşkanı tek taraflı çekilme yetkisini kullanamaz."
+  ]
+ },
+ {
+  "id": "m40",
+  "no": 40,
+  "baslik": "Meclis Denetimi",
+  "kisim": "yasama",
+  "ozet": "Meclis; soru, görüşme, araştırma ve soruşturma yollarıyla hükümeti ve kamu kurumlarını denetler.",
+  "aciklama": "Milletvekiline ilettiğin bir sorunu, o da Meclis’te hükümete soru olarak yöneltebilir.",
+  "metin": [
+   "TBMM, hükümeti ve kamu kurumlarını aşağıdaki yollarla denetler: a. Soru b. Genel görüşme c. Meclis araştırması d. Meclis soruşturması",
+   "Denetim usul ve esasları kanunla düzenlenir. Denetim yetkisi mutlak olup, hiçbir şekilde kısıtlanamaz.",
+   "Hükümetin siyasi sorumluluğuna ilişkin yapıcı güvensizlik oyu Madde 44 hükümleri uyarınca kullanılır."
+  ]
+ },
+ {
+  "id": "m41",
+  "no": 41,
+  "baslik": "Bütçe Kanunu",
+  "kisim": "yasama",
+  "ozet": "Bütçeyi hükümet hazırlar, Meclis karara bağlar; bütçe yeni yılın ilk 90 gününde de çıkmazsa Meclis seçimi yenilenir.",
+  "aciklama": "Bütçe gecikirse kamu hizmetleri geçici bütçeyle sürer, ama uzlaşamayan Meclis yeniden senin karşına çıkar.",
+  "metin": [
+   "Bütçe kanunu teklifi, hükümet tarafından hazırlanır ve mali yılbaşından önce TBMM’ye sunulur.",
+   "Meclis, bütçe teklifini ilgili komisyonlarda ve Genel Kurulda detaylıca görüşerek karara bağlar.",
+   "Bütçe görüşmeleri şeffaf bir şekilde kamuoyuna açık yapılır. Bütçe onayı Meclis'in temel yetkisidir.",
+   "Yeni mali yıl için bütçe zamanında kabul edilmezse kamu hizmetlerinin kesintiye uğramaması amacıyla geçici bütçe uygulanır. Geçici bütçe, önceki yıl bütçesinde yer alan zorunlu ve devam eden harcamaların aylık olarak on ikide biri esas alınarak yürütülür; yeni yatırım ve yeni borç taahhütlerine izin vermez. Geçici bütçe işlemleri şeffaflıkla yayımlanır ve Sayıştay denetimine tabidir.",
+   "Yeni mali yılın başlangıcından itibaren doksan gün içinde TBMM yeni bütçeyi kabul etmezse Meclis seçiminin yenilenmesi anayasal olarak zorunludur. Yeni bütçenin kabulüne kadar geçici bütçe hükümleri, kamu hizmetlerinin sürekliliği için uygulanır. Bu nedenle seçimlerin yenilenmesi milletvekillerinin Madde 33’teki dönem hesabını değiştirmez. Seçimlerin yenilenmesi halinde Madde 31’deki altmış günlük seçim takvimi ve Meclisin görev sürekliliği hükümleri uygulanır. Seçimlerin yenilenmesi nedeni doğduktan sonra önceki TBMM’nin bütçeyi kabul etmesi seçim takvimini durdurmaz. Meclis seçiminin başka bir anayasal sebeple yenilenmesi halinde de, aynı yasama dönemindeki bütçe süresinin dolması ayrı bir seçim doğurmaz veya mevcut takvimi uzatmaz. Her iki halde bütçe yeni TBMM’nin ilk toplantısına kadar kabul edilmemişse, yeni TBMM’nin ilk toplantısından itibaren yeni bir doksan günlük bütçe kabul süresi başlar. Bu süre içerisinde geçici bütçe hükümleri uygulanır; yeni süre içinde bütçe yine kabul edilmezse milletvekili seçimleri yeniden yenilenir. Yenilenen seçimden önce bütçe kabul edilmişse yeniden kabul zorunluluğu doğmaz."
+  ]
+ },
+ {
+  "id": "m42",
+  "no": 42,
+  "baslik": "Yürütme Yetkisi",
+  "kisim": "yurutme",
+  "ozet": "Ülkeyi Başbakan ve Bakanlar Kurulu yönetir; hükümet hiçbir durumda kanun yerine geçen kararname çıkaramaz.",
+  "aciklama": "Haklarını etkileyen bir kural, bir gecede kararnameyle değil, Meclis’te görüşülen kanunla değişir.",
+  "metin": [
+   "Yürütme yetkisi, Başbakan ve Bakanlar Kurulu tarafından, Anayasa ve kanunlara uygun olarak kullanılır ve bu yetki Anayasal sınırlar içindedir.",
+   "Kanun koyma, değiştirme ve kaldırma yetkisi TBMM’ye aittir. Yürütme, hiçbir durumda kanun hükmünde kararname çıkaramaz; olağanüstü hal de bunun istisnası değildir. Hükümet, kanunların uygulanmasını sağlamak üzere onlara uygun tüzük, yönetmelik ve diğer düzenleyici işlemler çıkarabilir; bunlar bağımsız idari yargının denetimine tabidir."
+  ]
+ },
+ {
+  "id": "m43",
+  "no": 43,
+  "baslik": "Cumhurbaşkanı",
+  "kisim": "yurutme",
+  "ozet": "Tarafsız Cumhurbaşkanını Meclis en fazla iki kez, beşer yıllığına seçer; Meclis 30 günde seçemezse karar halka geçer.",
+  "aciklama": "Meclis uzlaşamazsa hem Meclis yenilenir hem de Cumhurbaşkanını doğrudan sen seçersin.",
+  "metin": [
+   "Cumhurbaşkanı, Devletin tarafsız başıdır; Türkiye Cumhuriyeti’nin birliğini temsil eder. Görevi, Anayasal düzeni, temel hak ve özgürlükleri ile vatandaşların haklarını korumak ve devletin devamlılığını sağlamaktır. Yürütmenin siyasi sorumluluğu hükümete aittir.",
+   "Cumhurbaşkanlığı seçimi, TBMM tarafından en fazla otuz gün içinde üç tura kadar gizli oyla yapılır. İlk iki turda TBMM üye tam sayısının üçte ikisi (500 üyede en az 334 oy), üçüncü turda beşte üçü (500 üyede en az 300 oy) aranır. Her turda yeni uzlaşma adayları gösterilmesi mümkündür; önceki adayların yeniden aday gösterilmesi engellenemez.",
+   "Otuz günlük sürenin sonunda üçüncü tur dahil Cumhurbaşkanı seçilememişse milletvekili seçimleri anayasal olarak yenilenir ve Cumhurbaşkanlığı seçiminin ilk turu milletvekili genel seçimiyle aynı gün halk tarafından yapılır. Bu istisnai seçimde en az elli milletvekili veya en az yüz bin seçmen aday gösterebilir. Adaylık şartları, görevde tarafsızlık ilkesi ve dönem sınırı aynen geçerlidir. Genel, eşit ve gizli oyla yapılan ilk turda geçerli oyların yarısından fazlasını alan aday seçilir. Bu çoğunluk sağlanamazsa ilk turda en çok oy alan iki aday arasında on dört gün sonra ikinci tur yapılır; ikinci turda geçerli oyların yarısından fazlasını alan aday seçilir. Bağımsız Seçim Kurulu seçim takvimini, gerekli ikinci tur dahil oy verme işlemlerinin yenileme sebebinin doğduğu tarihten itibaren en geç altmış gün içinde tamamlanmasını sağlayacak biçimde düzenler; ilk tur en geç kırk altıncı gün yapılır. Seçimlerin yenilenmesinin geri alınamazlığı, Meclisin görev sürekliliği ve Madde 46’nın fiili imkânsızlık güvencesi saklıdır. Aday gösterme, imzaların doğrulanması ve seçimlerin diğer uygulama usulleri kanunla düzenlenir. Yenileme sebebinin doğmasından sonra önceki TBMM bu seçim usulünü değiştirerek veya gecikmiş bir Cumhurbaşkanı seçimi yaparak halk tarafından gerçekleştirilecek seçimi engelleyemez. Bu istisnai seçim dışında olağan Cumhurbaşkanı seçimi TBMM tarafından gerçekleştirilir. Milletvekillerinin Madde 33’te ve Cumhurbaşkanının bu maddede öngörülen dönem hesapları aynen uygulanır.",
+   "Cumhurbaşkanının görev süresi beş yıldır. Hiç kimse, seçim usulü ne olursa olsun, Cumhurbaşkanlığına ikiden fazla seçilemez. Kesinleşmiş her Cumhurbaşkanlığı seçimi bir dönem olarak sayılır. Görev süresinin tamamlanmamış olması, seçimlerin yenilenmesi, istifa veya görevin başka bir nedenle sona ermesi bu sınırı değiştirmez. Bu kuralın istisnası yoktur.",
+   "Cumhurbaşkanlığına aday olabilmek için adaylık tarihinde 70 yaşını geçmemiş olmak gerekir. Görev süresinde 70 yaşını aşmak başlı başına dönemini tamamlamaya engel değildir.",
+   "Cumhurbaşkanı tarafsızlık ilkesine bağlıdır ve siyasi faaliyette bulunamaz. Görev süresince herhangi bir siyasi partiye üye olamaz veya siyasi propaganda yapamaz. Tarafsızlığın ağır ve kasıtlı ihlali, bu maddedeki bağımsız yargısal görevden alma usulüne tabidir.",
+   "Cumhurbaşkanının görev ve yetkileri şunlardır: a. Madde 38 uyarınca kanunları yayımlamak, gerekçeli olarak bir kez Meclis’e geri göndermek veya anayasal denetim için başvurmak. b. TBMM’nin onayladığı uluslararası anlaşmaları onaylamak ve yayımlamak. c. Bakanlar Kurulundan gerekli bilgileri almak, görüşmelere bilgi ve anayasal denge amacıyla katılmak; icrai toplantılara başkanlık etmemek, hükümete emir veya talimat vermemek. d. Madde 44 uyarınca TBMM’deki siyasi partilerle istişare ederek seçilmiş milletvekilleri arasından Başbakan adayı göstermek; TBMM’nin seçtiği Başbakanı atamak ve istifasını kabul etmek. e. Madde 54 uyarınca Anayasa Mahkemesi üyelerinden beşini seçmek; diğer yüksek mahkeme üyelerini, Anayasanın ilgili hükümleri ve kanunla belirlenen nesnel liyakat usulleri çerçevesinde, yargı kurullarının anayasal yetkileri saklı kalmak üzere atamak. f. Silahlı Kuvvetlerin Başkomutanlığını anayasal ve tarafsız sıfatıyla temsil etmek; Madde 45’te belirtilen üst düzey askerî atamaları yapmak. g. Devletin denetim organlarının raporlarını Meclis’e sunmak. h. Milletlerarası ilişkilerde Devleti temsil etmek. i. Yabancı devletlerin temsilcilerini kabul etmek. j. Sürekli hastalık, sakatlık ve kocama sebebiyle belirli kişilerin cezalarını hafifletmek veya kaldırmak. k. Anayasa Mahkemesine iptal davası açmak. Cumhurbaşkanının yetkileri yalnızca Anayasa ile tanımlanır; kanunlar bu yetkilerin uygulama usulünü düzenler, yeni siyasi veya icrai yetki veremez.",
+   "Cumhurbaşkanı hükümetin temel hakları veya Anayasal düzeni ciddi biçimde ihlal ettiğini düşündüğünde, gerekçeli bir raporu kamuoyuna ve TBMM’ye sunabilir. Meclis bu raporu kanunda belirlenen kısa süre içinde görüşmek zorundadır. Cumhurbaşkanı ayrıca ihlalin giderilmesi için yetkili bağımsız yargı merciine başvurabilir; bu başvuru öncelikle incelenir.",
+   "Hükümetin görevine devam edip etmeyeceğine yalnızca TBMM karar verir. Cumhurbaşkanı hükümeti kendi başına görevden alamaz, Meclisi kendi takdiriyle feshedemez ve hükümetin siyasi faaliyetlerine müdahale edemez.",
+   "Cumhurbaşkanı, Madde 78’de belirtilen esaslara uygun olarak valileri atar.",
+   "Cumhurbaşkanı, göreve başlarken Ek I’de yer alan Cumhurbaşkanı yeminini eder.",
+   "Cumhurbaşkanının suç teşkil eden eylemleri hakkında Madde 34 ve 54 uyarınca bağımsız savcılık herhangi bir siyasi izin aranmaksızın soruşturma yürütür. Görevle bağlantılı suçlar Yüce Divanda, kişisel suçlar olağan mahkemelerde görülür. Ceza muhakemesine ilişkin koruma tedbirlerinde Madde 34’teki beş üyeli bağımsız Yargıtay heyeti ve hızlı itiraz güvencesi Cumhurbaşkanı için de geçerlidir; on üçüncü fıkradaki ayrı anayasal görevden alma ve geçici görevden uzaklaştırma usulü saklıdır. Makamla bağdaşmayan suç nedeniyle kesin mahkûmiyetin göreve etkisi, bağımsız yargı kararıyla ve kanunda açıkça belirlenmiş koşullarla tespit edilir.",
+   "Suç soruşturmasından ayrı olarak, Cumhurbaşkanının anayasal düzeni, tarafsızlığını veya anayasal görev sınırlarını ağır ve kasıtlı biçimde ihlal ettiği iddiasıyla en az yüz milletvekili somut delile dayanan gerekçeli başvuruda bulunabilir. Kamu Denetçisi de ilgili somut tespitlerini bağımsız yargı mercilerine iletebilir. Esası karara bağlayacak Anayasa Mahkemesi heyetinden ayrı ve bağımsız yargısal ön inceleme heyeti iddianın ciddi ve yeterli dayanağa sahip olup olmadığını belirler. Siyasi görüş ayrılığı veya görev alanında hukuka uygun tercihler tek başına görevden alma sebebi değildir. Savunma hakkı güvence altına alınarak Anayasa Mahkemesi Genel Kurulunun en az on (15 üyeden 10) üyesinin oyuyla görevden alma kararı verilebilir. Soruşturma veya başvuru tek başına görevden uzaklaştırma doğurmaz. Devam eden ağır anayasal ihlalin önlenmesi için zorunlu ve ölçülü ise Anayasa Mahkemesi aynı çoğunlukla, gerekçeli ve süreli geçici görevden uzaklaştırma kararı verebilir.",
+   "Cumhurbaşkanının geçici engelinde, makamının ölüm, istifa, görevden alma ya da başka bir hukuki sebeple kalıcı olarak boşalması halinde veya görev süresi sona erdiğinde yeni Cumhurbaşkanı henüz göreve başlamamışsa TBMM Başkanı vekâlet eder. Vekil yalnızca olağan ve zorunlu anayasal görevleri yerine getirir; zorunlu olmayan kalıcı atamalar ve uzun vadeli taahhütler yapamaz. Kalıcı boşalmadan itibaren en geç otuz gün içinde bu maddedeki üç turlu seçim usulüyle yeni Cumhurbaşkanı seçilir; seçim gerçekleşmezse üçüncü fıkra uygulanır. Yeni seçilen Cumhurbaşkanı beş yıllık yeni dönem için görev yapar; bu seçim de kişinin iki seçim hakkından biridir. Vekâlet, geçici engelin ortadan kalkmasıyla asıl Cumhurbaşkanının görevine dönmesi veya yeni Cumhurbaşkanının yemin ederek göreve başlaması anında kendiliğinden sona erer. Bu haller gerçekleşinceye kadar vekâlette kesinti olmaz. Madde 31 uyarınca Meclis yenilenmişse vekâlet yeni TBMM’nin ilk toplantısına kadar önceki TBMM Başkanında kalır; ilk toplantıyla birlikte yeni TBMM Başkanı henüz seçilmemişse, İçtüzük uyarınca ilk toplantının geçici başkanlığını üstlenen seçilmiş milletvekiline, yeni TBMM Başkanı seçildiğinde ise ona geçer. Cumhurbaşkanlığına vekâlet eden kişi Meclis oturumlarına başkanlık edemez; bu görev İçtüzükte belirlenen diğer seçilmiş milletvekili tarafından yerine getirilir. Yeni Cumhurbaşkanının göreve başlaması geciktirilemez; vekâlet hiçbir makam sahibinin görev süresini uzatmaz veya dönem hesabını değiştirmez."
+  ]
+ },
+ {
+  "id": "m44",
+  "no": 44,
+  "baslik": "Başbakan ve Bakanlar Kurulu",
+  "kisim": "yurutme",
+  "ozet": "Başbakan en az 251 milletvekilinin oyuyla seçilir; Meclis onu ancak yerine yenisini seçerek düşürebilir.",
+  "aciklama": "Hükümet düşerken yenisi hazır olur; 30 günde hükümet kurulamazsa yeniden sandığa gidersin.",
+  "metin": [
+   "Başbakan, halk tarafından seçilmiş bir milletvekili olmak zorundadır. Cumhurbaşkanı, TBMM’de temsil edilen siyasi partilerle istişare ederek milletvekilleri arasından Başbakan adayı gösterir. Aday, hükümet programını ve oluşturacağı Bakanlar Kurulunu oylamadan önce açıklar. TBMM’nin ilk toplantısından veya Başbakanlık makamının boşalmasından itibaren on gün içinde Cumhurbaşkanı aday göstermezse ya da gösterdiği aday gerekli çoğunlukla seçilemezse, en az elli milletvekili de hükümet programı ve Bakanlar Kurulu açıklanmak kaydıyla seçilmiş milletvekilleri arasından Başbakan adayı gösterebilir. Usulüne uygun gösterilen adaylar gecikmeksizin TBMM’nin açık oylamasına sunulur; Cumhurbaşkanı bu adaylıkları veya oylamayı engelleyemez. Birden fazla aday bulunduğunda eşit adaylık şartlarını ve her turda tek aday lehine oy kullanılmasını sağlayan turlu seçim usulü TBMM İçtüzüğünde düzenlenir; ikinci fıkradaki karar yeter sayısı değiştirilemez. Otuz günlük toplam hükümet kurma süresi uzamaz veya yeniden başlamaz.",
+   "Başbakan adayı, TBMM üye tam sayısının salt çoğunluğuyla (500 üyede en az 251 oy) seçilir. Cumhurbaşkanı, TBMM tarafından seçilen Başbakanı atamakla yükümlüdür; Cumhurbaşkanı tek başına Başbakan belirleyemez. Açıklanan Bakanlar Kurulu, bu güvenoyu ile göreve başlar.",
+   "Bakanlar Kurulu Başbakan tarafından oluşturulur. Bakanlar, TBMM üyeleri arasından veya TBMM dışından atanabilir. Meclis dışından atanan bakanlar Madde 33’teki vatandaşlık, ikamet, yaş, eğitim ve adli sicil dahil adaylık şartlarına tabi olup milletvekilliğine ilişkin dönem sınırı yalnızca milletvekili olarak seçilmeleri bakımından uygulanır. Madde 34’teki mal beyanı, ticari görevlerden ayrılma ve çıkar çatışması hükümleri bütün bakanlar için geçerlidir.",
+   "Hükümet ve bakanlar, TBMM’ye karşı siyasi sorumluluk taşır. Bakanlar ayrıca Başbakana karşı sorumludur. Atanmış bir bakan veya başka bir idari makam, seçilmiş kişilere onların anayasal görev ve yetkileri bakımından hiyerarşik emir veremez, bu yetkilere el koyamaz ve onları görevden alamaz. Bağımsız yargının ve kanuni mali denetimin yetkileri saklıdır.",
+   "TBMM, mevcut hükümeti ancak yapıcı güvensizlik oyuyla görevden düşürebilir. Bu amaçla güvensizlik önergesini veren milletvekilleri, hükümet programını ve Bakanlar Kurulunu önceden açıklayan yeni bir Başbakan adayını seçilmiş milletvekilleri arasından doğrudan gösterir; Cumhurbaşkanının aday göstermesi veya ön izni aranmaz. Yeni adayın TBMM üye tam sayısının salt çoğunluğuyla (500 üyede en az 251 oy) açık oylamada seçilmesi gerekir. Cumhurbaşkanı TBMM tarafından seçilen yeni Başbakanı atamakla yükümlüdür. Yeni Başbakan seçilmediği sürece mevcut hükümeti düşürmeye yönelik gensoru sonuç doğurmaz.",
+   "Milletvekili seçimlerinden sonra TBMM’nin ilk toplantısından veya Başbakanlık makamının boşalmasından itibaren otuz gün içinde Madde 44’teki çoğunlukla yeni hükümet kurulamadığı takdirde milletvekili seçimleri yenilenir. Cumhurbaşkanı bu nedenle Meclisi kendi takdiriyle feshedemez; yenileme anayasal sürenin dolmasıyla gerçekleşir. Seçim takvimi, yenilemenin geri alınamazlığı, aynı yasama döneminde birden fazla yenileme sebebi için tek seçim takvimi ve mevcut Meclisin görev sürekliliği Madde 31’e tabidir. Yenileme nedeni doğduktan sonra önceki TBMM’nin hükümet kurması seçimleri engellemez. Yeni TBMM’nin ilk toplantısıyla yeni otuz günlük hükümet kurma süresi başlar; önceki TBMM’nin görev süresinde kurulmuş hükümet, yeni TBMM’nin güvenoyu ile hükümet göreve başlayıncaya kadar yedinci fıkradaki geçici görev sınırlarına tabidir.",
+   "Yeni hükümet göreve başlayıncaya kadar mevcut hükümet, yalnızca günlük ve zorunlu kamu hizmetlerini sürdürmekle görevli geçici hükümet olarak çalışır; yeni hükümeti bağlayacak olağanüstü ve uzun vadeli siyasi ya da mali taahhütlerde bulunamaz. Yetkilerinin kapsamı ve denetimi kanunla düzenlenir.",
+   "Başbakan ve bakanlar göreve başlarken Ek I’de kendileri için öngörülen ayrı yeminleri ederler."
+  ]
+ },
+ {
+  "id": "m45",
+  "no": 45,
+  "baslik": "Milli Güvenlik Kurulu (MGK)",
+  "kisim": "yurutme",
+  "ozet": "Millî Güvenlik Kurulu’nun kararları yalnızca tavsiyedir; ordunun yönetimi Meclis’e karşı sorumlu sivil hükümettedir.",
+  "aciklama": "Güvenlik konusunda askerler görüş bildirir, son sözü seçilmiş sivil yönetim söyler.",
+  "metin": [
+   "Milli Güvenlik Kurulu, Cumhurbaşkanı başkanlığında; Başbakan, Bakanlar Kurulu üyeleri, Genelkurmay Başkanı ve Kuvvet Komutanlarından oluşur.",
+   "MGK'nın sivil ağırlığı esas olup, sivil üyelerin sayısı askeri üyelerden fazla olmalıdır. Bu oran değiştirilemez.",
+   "MGK, Devletin milli güvenlik politikalarının oluşturulmasında görüş bildirir.",
+   "MGK’nın tavsiye kararları bağlayıcı değildir. Kararları bağlayıcı olamaz.",
+   "Türk Silahlı Kuvvetleri ve güvenlik kurumlarının icrai yönetimi, Anayasa ve kanunlara bağlı, TBMM’ye karşı sorumlu sivil hükümete aittir. Cumhurbaşkanı, Silahlı Kuvvetlerin Başkomutanlığını temsil eder ve anayasal denge ve denetim görevini yerine getirir; icrai komuta ve yönetim hükümetin siyasi sorumluluğu altındadır. Hiçbir askerî makam seçilmiş sivil makamların anayasal yetkilerinin üzerinde değildir. Güvenlik kurumları siyasi tarafsızlıkla ve hukuka uygun olarak faaliyet gösterir; TBMM’nin ve bağımsız yargının denetimi saklıdır.",
+   "Genelkurmay Başkanı ve Kuvvet Komutanları, kanunla belirlenen nesnel mesleki liyakat şartlarını sağlayan kişiler arasından Bakanlar Kurulunun gerekçeli önerisi üzerine Cumhurbaşkanı tarafından atanır. Cumhurbaşkanı yalnızca anayasal veya kanuni liyakat şartları bakımından gerekçeli itirazda bulunabilir; siyasi tercih nedeniyle atamayı engelleyemez. Uyuşmazlıklar hızlandırılmış bağımsız yargı denetimiyle çözülür.",
+   "Silahlı Kuvvetlerin ve diğer güvenlik kurumlarının idari ve mali faaliyetleri, yasama denetimi ve Sayıştay denetimine tabidir. Kanunen korunması gereken sınırlı güvenlik bilgilerinin denetimi engellenemez; açıklama usulü bağımsız denetime ve kanuna uygun biçimde düzenlenir."
+  ]
+ },
+ {
+  "id": "m46",
+  "no": 46,
+  "baslik": "Olağanüstü Hal İlanı",
+  "kisim": "yurutme",
+  "ozet": "Olağanüstü hal en fazla 30 gün için ilan edilir, her uzatmada Meclis onayı gerekir ve toplamı altı ayı geçemez.",
+  "aciklama": "Büyük bir afette bazı hakların geçici olarak kısıtlanabilir, ama işkence yasağı ve ifade özgürlüğünün özü aynen sürer.",
+  "metin": [
+   "Olağanüstü hal; doğal afet, ciddi salgın, anayasal düzeni ve insanların güvenliğini ciddi biçimde tehdit eden yaygın şiddet, temel kamu hizmetlerinin somut sistemik çöküşü veya insan yaşamına yönelik yakın ve ciddi tehlike nedeniyle, olağan yetkilerle giderilmesi mümkün olmadığında ilan edilebilir. Sebep teknolojiden veya krizin iç ya da dış kaynağından bağımsız olarak somut olgulara ve zorunluluğa dayanır. Ekonomik daralma, ağır ekonomik bunalım veya varsayımsal teknolojik risk tek başına olağanüstü hal gerekçesi olamaz. Acil ekonomik tedbirler Madde 38’deki olağan yasama usulüne özgü dar istisna kapsamında düzenlenir.",
+   "Olağanüstü hal, Bakanlar Kurulu kararıyla ve Cumhurbaşkanı onayıyla en fazla otuz günlük süreyle ilan edilebilir.",
+   "İlan kararı gerekçesi, kapsamı ve süresiyle birlikte derhal TBMM’nin onayına sunulur. TBMM en geç yedi gün içinde onaylamazsa olağanüstü hal kendiliğinden sona erer.",
+   "Meclis, olağanüstü hali onaylayabilir, süresini kısaltabilir veya kaldırabilir. Her uzatma, en fazla otuz günlük süre için yeni bir gerekçeli TBMM onayına tabidir. Aynı olağanüstü halin toplam süresi altı ayı geçemez; aynı nedenin yeniden ilan edilmesiyle bu sınır aşılamaz.",
+   "Olağanüstü hal süresince temel hak ve özgürlüklere müdahale yalnızca kanuni, zorunlu ve ölçülü tedbirlerle yapılabilir. Madde 8’deki genel ve özel güvenceler aynen uygulanır.",
+   "Madde 8’in üçüncü fıkrasında belirtilen çekirdek haklara ve ifade özgürlüğünün özüne hiçbir koşulda dokunulamaz. İfade özgürlüğünü sınırlamaya ilişkin Madde 8’in dördüncü fıkrasındaki özel koşullar olağanüstü halde de genişletilemez.",
+   "Olağanüstü halde kanun hükmünde kararname çıkarılamaz. Hükümet, acil tedbirleri önceden kanunla tanınmış yetkilerle alır. Yeni kanun gerekiyorsa TBMM Madde 38’deki dar ve hızlandırılmış yasama usulünü uygulayabilir. Olağanüstü hal kararları ve tedbirleri bağımsız yargı denetimine tabidir.",
+   "Olağanüstü hal süresince Anayasa ya da seçim kanunları değiştirilemez; olağanüstü hal anayasal seçim yenileme hükümlerinin uygulanmasını engellemez. Seçimler, olağanüstü hal ilanı gerekçesiyle kendiliğinden ertelenemez. Yalnızca güvenli ve dürüst seçimin fiilen mümkün olmadığının Bağımsız Seçim Kurulunca somut gerekçelerle tespiti, Anayasa Mahkemesinin ön onayı ve TBMM üye tam sayısının üçte ikisinin (500 üyede en az 334 oy) açık oyu ile en çok otuzar günlük sürelerle ertelenebilir. Her ertelemede aynı koşullar yeniden aranır; toplam altı ay aşılamaz. Fiili imkânsızlık sona erdiğinde seçim gecikmeksizin yapılır. Erteleme hiçbir makamın kullanmış olduğu seçim hakkını sıfırlamaz veya yeni seçim hakkı doğurmaz."
+  ]
+ },
+ {
+  "id": "m47",
+  "no": 47,
+  "baslik": "Seferberlik ve Savaş Hali",
+  "kisim": "yurutme",
+  "ozet": "Savaş kararı için Meclis’te en az 375, yurt dışına asker göndermek için en az 334 açık oy gerekir.",
+  "aciklama": "Askere çağrılmana yol açacak bir savaş kararını tek kişi veremez; hangi vekilin ne oy verdiğini de görürsün.",
+  "metin": [
+   "Savaş hali veya seferberlik ilanı, TBMM üye tam sayısının dörtte üçünün (500 üyede en az 375 oy) açık oyuyla alınan kararla yapılır.",
+   "Bu kararda, seferberlik veya savaşın nedenleri, süresi ve kapsamı açıkça belirtilir.",
+   "Savaş hali veya seferberlik ilanında da temel hak ve özgürlüklerin sınırlanmasında kanunilik, ölçülülük ve insan onurunun korunması esastır. Madde 8’deki çekirdek haklar ve ifade özgürlüğüne ilişkin özel güvenceler aynen uygulanır; bu haller yürütmenin kanun hükmünde kararname çıkarmasına izin vermez.",
+   "Türk Silahlı Kuvvetlerinin ülke dışında görevlendirilmesi veya yabancı askerî kuvvetlerin Türkiye’de bulunmasına izin verilmesi, uluslararası hukuka uygun olmak, amaç, kapsam ve süre açıkça belirtilmek şartıyla TBMM üye tam sayısının üçte ikisinin (500 üyede en az 334 oy) açık oyuyla mümkündür. Uzatma için yeniden aynı çoğunluk aranır. Uluslararası hukuka uygun doğrudan savunma gerektiren acil durumda hükümetin vatandaşları ve ülkeyi koruma yükümlülüğü saklıdır; TBMM derhal bilgilendirilir ve bu maddede gereken onay gecikmeksizin alınır. Milletvekillerinin bu maddedeki oyları isimleriyle kamuya açıklanır."
+  ]
+ },
+ {
+  "id": "m48",
+  "no": 48,
+  "baslik": "Yargı Yetkisi",
+  "kisim": "yargi",
+  "ozet": "Kararı bağımsız mahkemeler verir; hiç kimse hâkime emir veremez, telkinde bulunamaz.",
+  "aciklama": "Davan sürerken bir bakan veya yetkili hâkimi arayıp nasıl karar vereceğini söyleyemez.",
+  "metin": [
+   "Yargı yetkisi, Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır.",
+   "Hiçbir organ, makam, merci veya kişi, yargı yetkisinin kullanılmasında mahkemelere ve hâkimlere emir ve talimat veremez; genelge gönderemez; tavsiye ve telkinde bulunamaz. Bu yasak mutlaktır ve ihlali halinde hukuki yaptırımları gerektirir."
+  ]
+ },
+ {
+  "id": "m49",
+  "no": 49,
+  "baslik": "Yargı Bağımsızlığı ve Tarafsızlığı",
+  "kisim": "yargi",
+  "ozet": "Hâkimler ve savcılar bağımsızdır; Anayasa’ya, kanuna ve vicdanlarına göre karar verir.",
+  "aciklama": "Devlete karşı dava açtığında da hâkim, devletin değil hukukun tarafında durmalıdır.",
+  "metin": [
+   "Hâkimler ve savcılar görevlerinde bağımsızdır ve Anayasa’ya, kanuna ve hukuka uygun olarak vicdanî kanaatlerine göre karar verirler.",
+   "Yargı yetkisi, bağımsız mahkemelerce kullanılır ve tüm süreçlerde insan onuru temel alınır. Yargı bağımsızlığına yönelik her türlü müdahale yasa dışıdır.",
+   "Hâkimler ve savcılar göreve başlarken Ek I’de ayrı ayrı belirlenmiş yeminleri ederler."
+  ]
+ },
+ {
+  "id": "m50",
+  "no": 50,
+  "baslik": "Hâkimlik ve Savcılık Teminatı",
+  "kisim": "yargi",
+  "ozet": "Hâkim ve savcılar siyasetçiler tarafından görevden alınamaz; meslekten çıkarma ancak kendi kurullarında en az 11 oyla mümkündür.",
+  "aciklama": "Güçlü birini kızdıran bir karar verdiği için davana bakan hâkim görevden alınamaz.",
+  "metin": [
+   "Hâkimler ve savcılar, Madde 51 ve 52’de öngörülen, kanunda açıkça gösterilmiş nedenlere dayanan ve bağımsız yargı denetimine açık on bir oyla meslekten çıkarma kararı dışında azlolunamaz. Kendi istekleri dışında emekliye ayrılamaz, aylık, ödenek ve diğer özlük haklarından hukuka aykırı olarak mahrum edilemez. Bu güvence siyasi ya da idari makamlarca aşılamaz."
+  ]
+ },
+ {
+  "id": "m51",
+  "no": 51,
+  "baslik": "Hakimler Kurulu",
+  "kisim": "yargi",
+  "ozet": "Hâkimlerin atama, terfi ve disiplin işlerine, yarısını hâkimlerin yarısını Meclis’in seçtiği 16 üyeli bağımsız bir kurul karar verir.",
+  "aciklama": "Davana bakacak hâkimin atanmasına ve terfisine Adalet Bakanlığı karar veremez.",
+  "metin": [
+   "Hâkimler Kurulu, hâkimlerin özlük işlerine, atanmalarına, terfilerine, disiplin işlemlerine ve kanunda gösterilen koşullarda görevden alınmalarına karar veren bağımsız anayasal organdır. Adalet Bakanlığı ve diğer siyasi veya idari makamlar bu kararları alamaz ve Kurula talimat veremez.",
+   "Kurul on altı üyeden oluşur. Sekiz üye hâkimler tarafından kendi meslek mensupları arasından, diğer sekiz üye ise baroların ve hukuk fakültelerinin önerdiği deneyimli hukukçular arasından TBMM üye tam sayısının beşte üçüyle seçilir. Üyeler yedi yıl görev yapar ve yeniden seçilemezler. Kurul başkanını kendi üyeleri arasından belirler; başkanın ilave veya ağırlıklı oy hakkı yoktur.",
+   "Kurul kararları yargı denetimine tabidir. Kurulun bağımsızlığı ve kararlarının bağlayıcılığı kesindir.",
+   "Kademeli yenileme ve üyelik boşalmalarında Madde 67’deki ilkeler, Kurulun bu maddede öngörülen özel seçim usulü saklı kalmak üzere uygulanır.",
+   "Kurul, olağan kararlarını en az dokuz oyla; istem dışı meslekten çıkarma gibi en ağır disiplin kararlarını en az on bir oyla alır. Kararlar nesnel liyakat ölçütlerine dayanır, gerekçeli olur ve savunma hakkı korunur; bağımsız yargı önünde etkili itiraz yolu açıktır. Yargı mensubunun hukuka uygun vicdani kanaati siyasi veya idari disiplin yaptırımına neden olamaz."
+  ]
+ },
+ {
+  "id": "m52",
+  "no": 52,
+  "baslik": "Savcılar Kurulu",
+  "kisim": "yargi",
+  "ozet": "Savcıların atama, terfi ve disiplin işlerine, hâkimlerinkinden ayrı 16 üyeli bağımsız bir kurul karar verir.",
+  "aciklama": "Şikâyetini inceleyen savcının terfisine Adalet Bakanlığı karar veremez.",
+  "metin": [
+   "Savcılar Kurulu, savcıların özlük işlerine, atanmalarına, terfilerine, disiplin işlemlerine ve kanunda gösterilen koşullarda görevden alınmalarına karar veren bağımsız anayasal organdır. Adalet Bakanlığı ve diğer siyasi veya idari makamlar bu kararları alamaz ve Kurula talimat veremez.",
+   "Kurul on altı üyeden oluşur. Sekiz üye savcılar tarafından kendi meslek mensupları arasından, diğer sekiz üye ise baroların ve hukuk fakültelerinin önerdiği deneyimli hukukçular arasından TBMM üye tam sayısının beşte üçüyle seçilir. Üyeler yedi yıl görev yapar ve yeniden seçilemezler. Kurul başkanını kendi üyeleri arasından belirler; başkanın ilave veya ağırlıklı oy hakkı yoktur.",
+   "Kurul kararları yargı denetimine tabidir. Kurulun bağımsızlığı ve kararlarının bağlayıcılığı kesindir.",
+   "Kademeli yenileme ve üyelik boşalmalarında Madde 67’deki ilkeler, Kurulun bu maddede öngörülen özel seçim usulü saklı kalmak üzere uygulanır.",
+   "Kurul, olağan kararlarını en az dokuz oyla; istem dışı meslekten çıkarma gibi en ağır disiplin kararlarını en az on bir oyla alır. Kararlar nesnel liyakat ölçütlerine dayanır, gerekçeli olur ve savunma hakkı korunur; bağımsız yargı önünde etkili itiraz yolu açıktır. Yargı mensubunun hukuka uygun vicdani kanaati siyasi veya idari disiplin yaptırımına neden olamaz."
+  ]
+ },
+ {
+  "id": "m53",
+  "no": 53,
+  "baslik": "Yüksek Mahkemeler",
+  "kisim": "yargi",
+  "ozet": "Türkiye’nin yüksek mahkemeleri Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi’dir.",
+  "aciklama": "Davan ilk mahkemede bitmeyebilir; türüne göre hangi yüksek mahkemenin bakacağı bellidir.",
+  "metin": [
+   "Yüksek Mahkemeler; Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi’dir."
+  ]
+ },
+ {
+  "id": "m54",
+  "no": 54,
+  "baslik": "Anayasa Mahkemesi",
+  "kisim": "yargi",
+  "ozet": "15 üyeli Anayasa Mahkemesi kanunların Anayasa’ya uygunluğunu denetler; kararları herkesi bağlar ve hakkı çiğnenen kişi de başvurabilir.",
+  "aciklama": "Hakkın ihlal edildiyse ve diğer hukuk yollarını tükettiysen Anayasa Mahkemesi’ne bireysel olarak başvurabilirsin.",
+  "metin": [
+   "Anayasa Mahkemesi, Anayasa’nın üstünlüğü ve bağlayıcılığı ilkesini sağlamakla görevlidir.",
+   "Kanunların ve Meclis İçtüzüğü’nün Anayasa’ya uygunluğunu denetler. Bu denetim yetkisi mutlaktır. Yürütmenin kanunlara dayanarak çıkardığı tüzük, yönetmelik ve diğer idari düzenleyici işlemlerin hukuka uygunluğu bağımsız idari yargı tarafından denetlenir.",
+   "Anayasa Mahkemesi 15 üyeden oluşur.",
+   "Üyelerin beşi TBMM tarafından üye tam sayısının beşte üçüyle, beşi tarafsız Cumhurbaşkanı tarafından, beşi ise Yargıtay ve Danıştay Genel Kurullarınca kendi üyeleri arasından kanunla belirlenen dağılıma göre seçilir. Barolar, hukuk fakülteleri ve yüksek yargı kurumları bağımsız olarak aday gösterebilir. Adaylar en az 15 yıllık hukuk mesleği tecrübesine sahip olmalıdır. Adayların özgeçmişleri, mal beyanları ve liyakat değerlendirmeleri kamuya açık olur. TBMM ve Cumhurbaşkanı yalnızca bu aday havuzundan seçim yapar; seçimin gerekçesi kamuya açıklanır.",
+   "Üyelerin görev süresi on iki yıldır ve yeniden seçilemezler. Üyeliklerin yenilenmesi, bütün üyelerin aynı siyasi dönemde seçilmesini önleyecek biçimde farklı yıllara yayılır.",
+   "Anayasa Mahkemesine, temel hak veya özgürlüğü ihlal edilen herkes, etkili olağan hukuk yollarını tükettikten sonra bireysel başvuru yapabilir. Fiilen etkili bir yol bulunmadığında başvuru engellenemez; telafisi imkânsız zarar tehlikesinde acil geçici koruma sağlanır. Bireysel başvuru olağan temyiz incelemesinin yerine geçmez.",
+   "Anayasa Mahkemesi kararları kesin ve bütün kamu makamları, yargı organları, kuruluş ve kişiler için bağlayıcıdır. İlgili makamlar kararın gereklerini gecikmeksizin yerine getirmekle yükümlüdür. Kararın uygulanmasını kasten engelleyen veya reddeden kamu görevlileri bağımsız yargı önünde hukuki sorumluluk taşır. Yargı mensupları için bağımsız disiplin ve yargısal usuller uygulanır; hiçbir siyasi makam hâkimlere emir veremez.",
+   "Anayasa Mahkemesi Genel Kurulunun olağan kararları en az sekiz oyla; siyasi parti kapatma, anayasa değişikliği teklifini değiştirilemez anayasal çekirdeğe aykırılık nedeniyle reddetme, Madde 43 uyarınca ağır anayasal ihlal dolayısıyla Cumhurbaşkanını görevden alma ve bu kapsamdaki geçici tedbir kararları en az on oyla alınır.",
+   "Cumhurbaşkanı, Başbakan, bakanlar ve milletvekillerini görevleriyle bağlantılı suçlardan dolayı Yüce Divan sıfatıyla yargılar. Kişisel suçların yargılanması olağan mahkemelere aittir. Yüce Divan’da dava açılmasına ilişkin yargısal ön inceleme ile davanın esasını gören heyet birbirinden ayrı olur. Madde 34’teki soruşturma güvenceleri bu kişiler için de geçerlidir. Ön incelemeyi gerçekleştiren kişiler davanın esası hakkında karar veren heyette yer alamaz.",
+   "TBMM’ye ayrılmış beş üyelik için Madde 67’deki seçimde uzlaşma sağlanamaması halinde uygulanacak geçici bağımsız seçim heyeti usulü geçerlidir. Bu usul Cumhurbaşkanının ya da yüksek yargının beşer üyelik seçme payını artırmaz. Bu Maddeye özgü on iki yıllık görev süresi, liyakat şartları ve aday gösterme esasları saklıdır.",
+   "Kanunların ve TBMM İçtüzüğünün Anayasaya aykırılığı iddiasıyla doğrudan iptal davası açma hakkı Cumhurbaşkanına, en az elli milletvekiline (üye tam sayısının onda biri), TBMM’de grubu bulunan tüm siyasi partilere, Kamu Denetçisine ve görev alanlarıyla sınırlı olarak bağımsız anayasal kurullara aittir. Bu yetki, yasama veya yürütme organına emir verme yetkisi oluşturmaz; yargısal denetim talebidir. Başvuru ve inceleme süreleri kanunla düzenlenir; anayasal denetimin etkinliği engellenemez.",
+   "Bir davayı görmekte olan her mahkeme, uygulanacak bir kanun hükmünün Anayasaya aykırı olduğu kanaatine varır veya taraflardan birinin ileri sürdüğü aykırılık iddiasını ciddi bulursa Anayasa Mahkemesine gerekçeli itiraz başvurusunda bulunur. Yargılama ve geçici koruma usulleri, makul sürede karar ve etkin anayasal denetim güvenceleri saklı kalmak üzere kanunla belirlenir.",
+   "Bireysel başvurular beşer üyeden oluşan üç bölüm tarafından en az üç oyla karara bağlanır. İçtihat ayrılıkları, norm denetimi, anayasal önem taşıyan diğer meseleler ve Anayasanın Genel Kurula ayırdığı kararlar 15 üyeli Genel Kurulda değerlendirilir. Madde 34’teki yedi günlük itirazlar beş üyeli bölümlerden biri tarafından en az üç oyla karara bağlanır. Madde 33 ve 69 uyarınca milletvekilliğinin sona ermesine ve seçim kararlarına ilişkin özel başvurular Genel Kurul tarafından incelenir. Anayasada kesin süreye bağlanan dosyalar öncelikle görülür; bu süreleri ve etkili yargısal korumayı sağlayacak kesintisiz çalışma ve iş bölümü kanun ve Mahkeme İçtüzüğüyle düzenlenir. Genel Kurulun sekiz ve on oy şartları saklıdır.",
+   "Madde 43 kapsamındaki ağır ve kasıtlı anayasal ihlal nedeniyle görevden alma davalarında Anayasa Mahkemesi Genel Kurulu yetkilidir; bağımsız ön inceleme heyetinde görev alanlar esası karara bağlayamaz. Madde 39 ve 46’daki özel ön denetim ve Madde 89’daki anayasa değişikliği ön denetimi görevleri de bu Mahkemeye aittir."
+  ]
+ },
+ {
+  "id": "m55",
+  "no": 55,
+  "baslik": "Yargıtay",
+  "kisim": "yargi",
+  "ozet": "Ceza ve hukuk davaları gibi adli yargı kararlarını kural olarak son aşamada Yargıtay inceler.",
+  "aciklama": "Kira veya boşanma davandaki kararı, kanun başka bir mahkemeye bırakmadıysa son olarak Yargıtay inceler.",
+  "metin": [
+   "Yargıtay, adli yargı mercilerince verilen ve kanunun başka bir adli yargı merciine bırakmadığı karar ve hükümlerin son inceleme merciidir.",
+   "Yargıtay Cumhuriyet Başsavcısı, Savcılar Kurulunun kanunda belirlenen nesnel liyakat ölçütlerine göre her biri en az on bir üyenin oyuyla belirlediği üç aday arasından Cumhurbaşkanı tarafından seçilir ve atanır. Cumhurbaşkanı, kanunda belirlenen süre içinde bu üç adaydan birini atamakla yükümlüdür; aday listesini reddedemez veya iade edemez. Başsavcının görev süresi yedi yıldır ve yeniden seçilemez."
+  ]
+ },
+ {
+  "id": "m56",
+  "no": 56,
+  "baslik": "Danıştay",
+  "kisim": "yargi",
+  "ozet": "Danıştay, devletin işlemlerine karşı açılan idari davalara bakar ve hükümetin gönderdiği kanun tasarıları hakkında görüş bildirir.",
+  "aciklama": "Bir kamu kurumunun işlemine karşı açtığın dava, idari yargının yüksek mahkemesi Danıştay’a kadar gidebilir.",
+  "metin": [
+   "Danıştay, idari davaları görmekle görevlidir.",
+   "Hükümetçe gönderilen kanun tasarıları hakkında görüş bildirir.",
+   "Tüzük tasarılarını ve imtiyaz şartlaşma ve sözleşmelerini inceler.",
+   "Kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında Danıştay’a bırakılan diğer işleri yapar."
+  ]
+ },
+ {
+  "id": "m57",
+  "no": 57,
+  "baslik": "Uyuşmazlık Mahkemesi",
+  "kisim": "yargi",
+  "ozet": "Bir davaya adli yargının mı idari yargının mı bakacağı tartışmalıysa Uyuşmazlık Mahkemesi karar verir.",
+  "aciklama": "İki mahkeme de “bu dava benim işim değil” derse, davan ortada kalmaz; Uyuşmazlık Mahkemesi yolu gösterir.",
+  "metin": [
+   "Uyuşmazlık Mahkemesi, adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümler."
+  ]
+ },
+ {
+  "id": "m58",
+  "no": 58,
+  "baslik": "Yargının Şeffaflığı",
+  "kisim": "yargi",
+  "ozet": "Duruşmalar herkese açıktır; mahkeme kararları gerekçesiyle yayımlanır.",
+  "aciklama": "Merak ettiğin bir duruşmayı izleyebilir, kararın gerekçesini okuyabilirsin.",
+  "metin": [
+   "Duruşmalar aleni yapılır ve yargı kararları gerekçeleriyle birlikte kamuoyuna açıkça yayımlanır. Şeffaflık ilkesi esastır.",
+   "Mahkemelerin yıllık istatistikleri ve performans raporları şeffaf bir şekilde kamuoyuyla paylaşılır."
+  ]
+ },
+ {
+  "id": "m59",
+  "no": 59,
+  "baslik": "Yargı Mensuplarının Mal Beyanı",
+  "kisim": "yargi",
+  "ozet": "Hâkimler, savcılar ve diğer yargı mensupları mal varlıklarını düzenli olarak bildirir; bağımsız bir kuruluş bunları inceler.",
+  "aciklama": "Davana bakan hâkimin mal varlığındaki açıklanamayan artışlar bağımsız denetimde görülebilir.",
+  "metin": [
+   "Hâkimler, savcılar ve tüm yargı mensupları, mal varlıklarını düzenli olarak beyan etmekle yükümlüdür. Bu, yolsuzlukla mücadelenin temelidir.",
+   "Bu beyanlar, bağımsız bir denetim kuruluşu tarafından incelenir ve belirli şeffaflık kuralları çerçevesinde kamuoyuyla paylaşılır."
+  ]
+ },
+ {
+  "id": "m60",
+  "no": 60,
+  "baslik": "Yargı Etiği Kurulu",
+  "kisim": "yargi",
+  "ozet": "Yargı mensuplarının etik kurallara uyup uymadığını bağımsız bir kurul denetler.",
+  "aciklama": "Bir hâkimin etik dışı davrandığı düşünülüyorsa, bunu bağımsız bir kurul soruşturabilir.",
+  "metin": [
+   "Yargı Etiği Kurulu, yargı mensuplarının etik davranış ilkelerine uyumunu denetler ve etik ihlallerine ilişkin soruşturma yürüterek gerekli tavsiye kararları veya yaptırımlar hakkında ilgili kurullara önerilerde bulunur.",
+   "Kurul; yargı camiası içinden (hâkim, savcı) ve dışından (akademisyenler, hukuk dernekleri temsilcileri) bağımsız hukukçulardan oluşur.",
+   "Üyeleri, TBMM tarafından üye tam sayısının beşte üç çoğunluğuyla seçilen, 7 yıl görev yapan ve yeniden seçilemeyen tarafsız kişilerden oluşur.",
+   "Kurulun kararları bağlayıcı olup, yargı mercilerince denetlenebilir. Kurulun bağımsızlığı ve etik denetim yetkisi esastır."
+  ]
+ },
+ {
+  "id": "m61",
+  "no": 61,
+  "baslik": "Jüri Uygulaması",
+  "kisim": "yargi",
+  "ozet": "Ağır ceza davalarında rastgele seçilen yurttaşlar, hâkimlerle birlikte görev yapar.",
+  "aciklama": "Kurayla seçilirsen, bir cinayet davasında hâkimlerle birlikte görev yapabilirsin.",
+  "metin": [
+   "Ceza yargılamalarında, yalnızca ağır cezalık suçlarda — özellikle kasten öldürme, ağır terör suçları, insanlığa karşı suçlar ve devlet güvenliğine ilişkin suçlarda — halkın yargılama sürecine katılımını sağlamak amacıyla karma jüri sistemi uygulanır.",
+   "Jüri sistemi, adil yargılanma hakkının bir parçasıdır ve profesyonel hâkimlerle birlikte görev yapar.",
+   "Jüri üyeleri, toplumun farklı kesimlerini temsil edecek şekilde Bağımsız Seçim Kurulu tarafından şeffaf, rastgele ve adil yöntemlerle belirlenir.",
+   "Jürinin görev ve yetkileri, yargılamadaki rolü ve kararlarının hukuki niteliği kanunla ayrıntılı olarak düzenlenir."
+  ]
+ },
+ {
+  "id": "m62",
+  "no": 62,
+  "baslik": "Vatandaşlık Esasları",
+  "kisim": "diger",
+  "ozet": "Bütün yurttaşlar eşittir; “Türk” sözcüğü ırkı veya dini değil, ortak yurttaşlığı anlatır.",
+  "aciklama": "Kökenin veya dinin ne olursa olsun, başka her yurttaşla aynı haklara ve yükümlülüklere sahipsin.",
+  "metin": [
+   "Türkiye Cumhuriyeti vatandaşlığı; doğum, soy bağı veya kanunda belirlenen usullerle kazanılır.",
+   "Türkiye Cumhuriyeti vatandaşı olan herkes, eşit haklara ve yükümlülüklere sahiptir; hiçbir ayrım gözetilmez. Eşitlik ilkesi mutlaktır.",
+   "Vatandaşlık; ırk, dil, din veya etnik köken temelinde tanımlanamaz; “Türk” kavramı ortak yurttaşlık kimliğini ifade eder."
+  ]
+ },
+ {
+  "id": "m63",
+  "no": 63,
+  "baslik": "Vatandaşlık Kazanımı ve Yükümlülükleri",
+  "kisim": "diger",
+  "ozet": "Bir yılda sonradan vatandaş olanların sayısı nüfusun binde birini geçemez.",
+  "aciklama": "Vatandaşlığa başvuran bir arkadaşın koşulları sağlasa da yıllık üst sınır nedeniyle beklemek zorunda kalabilir.",
+  "metin": [
+   "Vatandaşlık kazanımı ve kaybı yalnızca kanunla düzenlenir.",
+   "Vatandaşlık kazanımında asgari ikamet süresi ve kamu yararı esaslı istisnalar kanunla belirlenir.",
+   "Doğum ve soy bağı yoluyla vatandaşlık kazanımı dışında, yabancıların sonradan vatandaşlığa alınması bir takvim yılında Türkiye’nin toplam nüfusunun binde birini (yüzde 0,1) aşamaz. Bu anayasal üst sınır olağan kanun veya Meclis kararıyla artırılamaz.",
+   "Türkiye Cumhuriyeti vatandaşları, Anayasa ile güvence altına alınan oy hakkı, kamu hizmetlerine erişim ve sosyal haklar gibi temel vatandaşlık haklarına sahiptir.",
+   "Vatandaşlar, vergi ödeme, askerlik hizmeti (kanunla belirlenen istisnalar hariç) ve çevreye karşı sorumluluk gibi Anayasa ve kanunlarla belirlenen yükümlülüklere sahiptir."
+  ]
+ },
+ {
+  "id": "m64",
+  "no": 64,
+  "baslik": "Kültür, Dil ve Sanat",
+  "kisim": "diger",
+  "ozet": "Devlet kültürel mirası, farklı dilleri ve sanatı korur; Türkçe zorunlu kalmak koşuluyla çok dilli eğitim desteklenebilir.",
+  "aciklama": "Evde konuştuğun anadilini öğrenme ve kullanma hakkın güvence altındadır.",
+  "metin": [
+   "Devlet, kültürel mirası korumak, müzeleri, tarihi eserleri ve farklı dilleri desteklemekle yükümlüdür.",
+   "Azınlık kültürlerine ve geleneklerine saygı gösterilir ve bunların korunması için gerekli tedbirler alınır. Çok dilli eğitim, temel Türkçe eğitiminin zorunlu olması şartıyla, kanunla belirlenen çerçevede desteklenebilir.",
+   "Kültürel çeşitlilik, ülkenin zenginliği olarak kabul edilir. Yerel kültürler ve gelenekler korunur ve gelecek nesillere aktarılması için desteklenir.",
+   "Devlet, sanat, müzik, tiyatro ve diğer kültürel faaliyetleri teşvik eder ve bu alanda çalışanları destekler. Kültürel çeşitliliğin korunması devletin temel görevidir.",
+   "Herkesin farklı anadillerini öğrenme ve kullanma hakkı güvence altındadır."
+  ]
+ },
+ {
+  "id": "m65",
+  "no": 65,
+  "baslik": "Yurtdışındaki Vatandaşlar",
+  "kisim": "diger",
+  "ozet": "Yurt dışında yaşayan yurttaşları Meclis’te sekiz milletvekili temsil eder.",
+  "aciklama": "Kalıcı olarak Almanya’da yaşıyorsan oyunu, yurt dışına ayrılan seçim çevresi için kullanırsın.",
+  "metin": [
+   "Türkiye’de kalıcı ikameti bulunup geçici olarak yurt dışında olan vatandaşlar, Türkiye’de bağlı bulundukları seçim çevresi için oy kullanma hakkına sahiptir. Oy hakkının konsolosluklar aracılığıyla veya kanunla belirlenen güvenli yöntemlerle kullanılması sağlanır.",
+   "Yurt dışında kalıcı ikamet eden Türkiye Cumhuriyeti vatandaşlarını temsil etmek üzere, TBMM’nin 500 milletvekilinden sekizi özel yurt dışı seçim çevrelerinden seçilir. Bu seçmenler milletvekili seçimlerinde yalnızca ait oldukları yurt dışı seçim çevresi için oy kullanırlar. Çift oy kullanılması önlenir.",
+   "Yurt dışı seçim çevreleri milletvekilleri Madde 33’teki 15 yıl Türkiye’de ikamet ve diğer adaylık şartlarına aynen tabidir."
+  ]
+ },
+ {
+  "id": "m66",
+  "no": 66,
+  "baslik": "Kültür ve Eğitim İlişkisi",
+  "kisim": "diger",
+  "ozet": "Okullarda kültürel çeşitlilik, çevre bilinci, yurttaşlık sorumluluğu ve etik değerler öğretilir.",
+  "aciklama": "Çocuğun okulda çevreyi korumayı ve farklı kültürlere saygıyı da öğrenir.",
+  "metin": [
+   "Kültürel değerler, kültürel çeşitlilik ve ortak mirasa saygı, eğitim müfredatının temel unsurlarından biridir.",
+   "Çevre ve doğa bilinci eğitimi zorunlu eğitim müfredatının ayrılmaz bir parçasıdır. Vatandaşlık sorumlulukları ve etik değerler, eğitim sisteminin farklı kademelerinde dersler ve uygulamalar aracılığıyla öğrencilere kazandırılır."
+  ]
+ },
+ {
+  "id": "m67",
+  "no": 67,
+  "baslik": "Genel Esaslar",
+  "kisim": "denetim",
+  "ozet": "Denetim kurumları kimseden talimat almaz; üyelerini Meclis seçer, 90 günde uzlaşamazsa kurayla kurulan bağımsız bir heyet seçer.",
+  "aciklama": "Bir kurumu denetleyenler hükümetten emir alamaz; Meclis anlaşamadı diye o kurum üyesiz de kalmaz.",
+  "metin": [
+   "Bu Anayasa ile kurulmuş bağımsız denetim kurumları, Devletin şeffaflığını, hesap verebilirliğini ve hukuka uygunluğunu sağlamak amacıyla faaliyet gösterir.",
+   "Bu kurumlar, yürütme, yasama veya yargıdan talimat alamaz; görevlerini bağımsızlık ilkesine uygun olarak yerine getirir. Bağımsızlıkları Anayasal güvence altındadır ve ihlal edilemez.",
+   "Bu kurumların yetki ve görev alanları, insan onuruna saygı, şeffaflık, tarafsızlık ve kamu yararı esasına dayanır.",
+   "Bu kısımda belirtilen tüm bağımsız denetim kurumlarının üyeleri, TBMM tarafından üye tam sayısının beşte üç çoğunluğuyla seçilen, 7 yıl görev yapan ve bir daha seçilemeyen bağımsız kişilerden oluşur.",
+   "Kurullar başkanlarını kendi üyeleri arasından seçerler. Üyelikler, görev süresinin dolmasından önce başlatılan bir seçim takvimi ile farklı yıllarda kademeli olarak yenilenir. TBMM’de nitelikli seçim çoğunluğu hiçbir adaylık veya oylama turunda düşürülemez. Kurumun çalışmasını sürdürmek için aynı usul ve çoğunlukla önceden seçilmiş yedek üyeler kanunla belirlenen sınırlı süreyle geçici olarak görev yapabilir. Bu güvenceler, Anayasada öngörülen özel üye seçim usulleri saklı kalmak üzere bağımsız denetim kurumlarına uygulanır.",
+   "TBMM’ye ait bir üyelik için boşalmanın gerçekleşmesinden itibaren doksan gün içinde üye tam sayısının beşte üçüyle seçim yapılamazsa, Meclisin yalnızca o boş üyelik üzerindeki seçme yetkisi geçici bağımsız seçim heyetine geçer. Heyetin seçtiği üyenin liyakat şartları ve normal görev süresi, ilgili kurumun anayasal hükümlerine tabidir.",
+   "Geçici seçim heyeti on beş üyeden oluşur. İlgili kurumun görev alanına uygun meslek kuruluşları, üniversiteler ve sivil toplum kuruluşları tarafından önerilen, nesnel liyakat şartlarını taşıyan kişiler arasından, bu üç kaynak dengeli temsil edilecek biçimde şeffaf ve denetlenebilir kura ile belirlenir. Siyasi görev sahipleri, ilgili üyelik adayları ve adaylarla çıkar ilişkisi bulunanlar heyette görev alamaz. Heyet yalnızca ilgili boş üyeliğin seçimini tamamlamak üzere kurulur ve seçim sonucunda dağılır.",
+   "Heyet, ilgili kurum için belirlenmiş adaylar arasından en az sekiz oyla üye seçer. İlk turda sonuç alınamazsa en çok oyu alan iki aday arasında ikinci tur yapılır. Çıkar çatışması veya katılma engelinde aynı usulle belirlenmiş yedek üyeler görevlendirilir. Kura ve seçim takvimi, yeter sayılar, eşit oy halinde belirlenecek usul ve bağımsız yargı denetimi kanunla düzenlenir.",
+   "Bu usul, Anayasanın diğer maddelerinde TBMM tarafından beşte üç çoğunlukla seçileceği belirtilen bağımsız kurul ve mahkeme üyelerinin yalnızca TBMM’ye ayrılmış üyeliklerine uygulanır; diğer seçim merci ve kontenjanlarının yetkilerine müdahale etmez. Üyelik şartları, kurumlara özgü görev süreleri ve özel hükümler saklıdır.",
+   "Bağımsız kurul üyeleri göreve başlarken Ek I’de yer alan bağımsız kurul üyesi yeminini ederler."
+  ]
+ },
+ {
+  "id": "m68",
+  "no": 68,
+  "baslik": "Sayıştay",
+  "kisim": "denetim",
+  "ozet": "Sayıştay; bakanlıklar, belediyeler, kamu şirketleri ve fonlar dahil kamu parasının kullanıldığı her yeri denetler, raporlarını yayımlar.",
+  "aciklama": "Belediyenin veya belediye şirketinin parayı nasıl harcadığını Sayıştay raporundan okuyabilirsin.",
+  "metin": [
+   "Sayıştay, merkezi yönetim bütçesi kapsamındaki kamu idareleri, sosyal güvenlik kurumları, yerel yönetimler, belediye şirketleri, kamu iktisadi teşebbüsleri, kamu fonları, güvenlik kurumları ve kamu kaynaklarını kullanan diğer kuruluşların kamu kaynaklarına ilişkin tüm gelir ve giderlerini, taşınır ve taşınmaz mallarını denetler. Kamu kaynağı kullanan özel veya diğer kuruluşlarda denetim ilgili kamu kaynağıyla sınırlıdır. Kamu kaynağının başka bir tüzel kişiye aktarılması denetimi ortadan kaldırmaz.",
+   "Sayıştay denetimi, hukuka uygunluk ve performans denetimi esaslarına göre yapılır.",
+   "Sayıştay raporları kamuya açık ve erişilebilir dijital ortamda yayımlanır. Performans denetimi ve tavsiyeler siyasi veya idari talimat niteliği taşımaz. Hukuka aykırı mali işlemlerden doğan sorumluluk bağımsız yargısal usulle karara bağlanır; etkili yargı yolu ve savunma hakları saklıdır."
+  ]
+ },
+ {
+  "id": "m69",
+  "no": 69,
+  "baslik": "Bağımsız Seçim Kurulu",
+  "kisim": "denetim",
+  "ozet": "Seçimleri bağımsız bir kurul yönetir; kampanyalara devlet desteği verilir, özel bağışlar bu desteğin beşte birini geçemez.",
+  "aciklama": "Oy vereceğin adayın kampanyasına kimin ne kadar bağış yaptığını görebilirsin.",
+  "metin": [
+   "Bağımsız Seçim Kurulu, seçimlerin ve halk oylamalarının adil, şeffaf ve demokratik bir şekilde yürütülmesini sağlamakla görevlidir.",
+   "Üyeleri, yargı, hukuk ve sivil toplum çevrelerinden TBMM tarafından üye tam sayısının beşte üç çoğunluğuyla seçilen, 7 yıl görev yapan ve yeniden seçilemeyen bağımsız kişilerden oluşur.",
+   "Seçim kampanyalarının finansmanı Bağımsız Seçim Kurulu tarafından denetlenir. Genel ve yerel seçim kampanyalarında devlet fonu ile destek sağlanır. Özel bağışların toplamı, devlet tarafından tahsis edilen kampanya desteğinin yüzde yirmisini aşamaz. Yabancı devletlerden, tüzel kişilerden ve anonim kaynaklardan bağış kabul edilemez.",
+   "Bütün bağışların kaynağı, bağışçının kimliği, tarihi, tutarı ve ayni katkıların parasal değeri; bütün harcamaların tutarı, amacı ve ödeme yapılan kişi veya kuruluş kalem kalem, zamanında ve erişilebilir biçimde kamuoyuna açıklanır. Kimlik numarası, özel adres ve benzeri gereksiz kişisel veriler yayımlanmaz. Kurulun kararları seçim süreçlerinde geçerlidir; aşağıdaki sınırlı anayasal itiraz yolu saklıdır.",
+   "Seçime katılan siyasi partiler, seçime katılan adaylar (bağımsız adaylar dahil), kendi seçme hakkının ihlal edildiğini veya kendi seçim çevresinde somut seçim usulsüzlüğü bulunduğunu ileri süren seçmenler ve ülke genelinde sistematik ihlal tespit eden Kamu Denetçisi, Bağımsız Seçim Kurulundaki itiraz yolları tüketildikten sonra, nihai kararın bildirilmesinden itibaren yedi gün içinde Anayasa Mahkemesine başvurabilir.",
+   "Başvuru, anayasal seçme ve seçilme hakkının ciddi ihlali veya seçim sonucunu etkileyebilecek ciddi usulsüzlük iddiasına ve somut delillere dayanır. Anayasa Mahkemesi en geç on beş gün içinde karar verir. Aynı olaya ilişkin başvurular birleştirilebilir. Başvuru tek başına seçim sonucunun uygulanmasını durdurmaz; zorunlu ve ölçülü geçici koruma yargı kararıyla sağlanabilir. Mahkeme gerekli ve ölçülü hukuki düzeltmeyi emreder; seçimin yenilenmesi son çaredir."
+  ]
+ },
+ {
+  "id": "m70",
+  "no": 70,
+  "baslik": "Çevre ve Doğa Koruma Kurulu",
+  "kisim": "denetim",
+  "ozet": "Çevre kurallarına uyulup uyulmadığını uzmanlardan oluşan bağımsız bir kurul denetler ve halka bildirir.",
+  "aciklama": "Yakınındaki bir fabrika çevre kurallarına uymuyorsa, bağımsız kurul bunu denetleyip halka bildirir.",
+  "metin": [
+   "Çevre ve Doğa Koruma Kurulu, çevrenin ve doğal kaynakların korunması, sürdürülebilir kalkınma ilkelerinin uygulanması ve çevre politikalarının denetlenmesi amacıyla kurulmuş bağımsız bir organdır.",
+   "Kurul, çevre mevzuatına uyumu denetler, ihlaller hakkında raporlar hazırlar ve kamuoyunu bilgilendirir.",
+   "Üyeleri, TBMM tarafından üye tam sayısının beşte üç çoğunluğuyla seçilen, 7 yıl görev yapan ve yeniden seçilemeyen çevre uzmanları ve bilim insanlarından oluşur. Kurulun tavsiyeleri ve raporları, devlet organları tarafından dikkate alınmak zorundadır."
+  ]
+ },
+ {
+  "id": "m71",
+  "no": 71,
+  "baslik": "Milletvekili Performans İzleme Kurulu",
+  "kisim": "denetim",
+  "ozet": "Milletvekillerinin Meclis’e katılımını ve tekliflerini bağımsız bir kurul izleyip açıklar, ama vekillere ceza veremez.",
+  "aciklama": "Seçtiğin milletvekilinin Meclis’e ne kadar katıldığını görür, değerlendirmeyi sandıkta kendin yaparsın.",
+  "metin": [
+   "Milletvekili Performans İzleme Kurulu, milletvekillerinin yasama faaliyetleri ve seçmenle ilişkileri bağlamındaki performanslarını şeffaf ve objektif kriterlere göre izlemek ve raporlamakla görevli bağımsız bir organdır.",
+   "Bu kriterler arasında milletvekillerinin genel kurul ve komisyonlara katılım oranları, sundukları kanun teklifi, soru önergesi ve araştırma önergesi sayıları, bu teklif ve önergelerin kabul oranları, seçmenle iletişim faaliyetleri ve kamuoyundaki temsiliyetleri yer alır.",
+   "Raporlar düzenli olarak kamuoyuna açıklanır. Kurul yalnızca nesnel ve doğrulanabilir bilgi ile şeffaf raporlama sağlar. Milletvekillerine yaptırım uygulayamaz, görev veya seçilme haklarına müdahale edemez. Performansı değerlendirme yetkisi seçmene aittir.",
+   "Üyeleri, TBMM tarafından üye tam sayısının beşte üç çoğunluğuyla seçilen, 7 yıl görev yapan ve yeniden seçilemeyen siyaset bilimi uzmanları, sosyologlar ve bağımsız denetçilerden oluşur."
+  ]
+ },
+ {
+  "id": "m72",
+  "no": 72,
+  "baslik": "Siyasi Partiler",
+  "kisim": "parti",
+  "ozet": "Siyasi partiler demokrasinin vazgeçilmez parçasıdır ve kendi içlerinde de demokratik olmak zorundadır.",
+  "aciklama": "Üyesi olduğun partide kararların yalnızca genel başkan tarafından alınmaması gerekir.",
+  "metin": [
+   "Siyasi partiler, demokratik siyasi hayatın vazgeçilmez unsurlarıdır.",
+   "Partiler, Anayasa ve kanunlara uygun olarak faaliyette bulunur.",
+   "Parti içi demokrasi esastır. Bu ilkeye aykırı hiçbir parti faaliyeti kabul edilemez."
+  ]
+ },
+ {
+  "id": "m73",
+  "no": 73,
+  "baslik": "Parti İçi Demokrasi",
+  "kisim": "parti",
+  "ozet": "Partiler bütün milletvekili adaylarını ve liste sırasını ön seçimle belirler; genel başkanlar en fazla iki kez seçilebilir.",
+  "aciklama": "Oy vereceğin listedeki sırayı genel merkez belirleyemez; ön seçim belirler.",
+  "metin": [
+   "Siyasi partiler milletvekili adaylarının tamamını ve aday listesinin sırasını demokratik, şeffaf ve adil parti içi ön seçimle belirlemek zorundadırlar. Genel merkez veya parti yönetimi tarafından atanan aday kontenjanı olamaz.",
+   "Parti genel başkanları toplam en fazla iki kez seçilebilir ve her dönem en fazla dört yıl sürer. Tamamlanmayan veya kesintiye uğrayan dönemler de seçim hakkından sayılır. Bu sınırlama parti içi demokratik yenilenmeyi ve liderlik değişimini güvence altına alır; hiçbir parti tüzüğü veya iç düzenlemesi bu sınırları aşamaz."
+  ]
+ },
+ {
+  "id": "m74",
+  "no": 74,
+  "baslik": "Parti Finansmanı",
+  "kisim": "parti",
+  "ozet": "Partilerin gelir ve giderleri herkese açıktır; yabancı devletten, tüzel kişiden ve kimliği belirsiz kaynaktan bağış alamazlar.",
+  "aciklama": "Oy verdiğin partinin parayı kimden aldığını ve neye harcadığını görebilirsin.",
+  "metin": [
+   "Siyasi partilerin gelir ve giderleri şeffaf olmak zorundadır.",
+   "Parti finansmanı, Sayıştay denetimine tabidir ve tüm gelir-gider bilgileri kamuya açık bir şekilde yayımlanır. Şeffaflık ilkesi kesindir.",
+   "Yabancı devletlerden, tüzel kişilerden ve anonim kaynaklardan bağış ve yardım kabul edilemez. Bu yasak mutlaktır."
+  ]
+ },
+ {
+  "id": "m75",
+  "no": 75,
+  "baslik": "Parti Kapatma",
+  "kisim": "parti",
+  "ozet": "Bir parti ancak demokratik düzene karşı şiddet kullanır veya şiddete teşvik ederse, Anayasa Mahkemesi kararıyla kapatılabilir.",
+  "aciklama": "Oy verdiğin parti, yalnızca görüşleri beğenilmediği için kapatılamaz.",
+  "metin": [
+   "Siyasi partiler, ancak Anayasa'nın temel ilkelerine ve demokratik düzene karşı açıkça ve şiddet kullanmaya teşvik eden veya şiddet kullanan eylemleri nedeniyle Anayasa Mahkemesi kararıyla kapatılabilir. Parti kapatma kararı, ancak bu şartlar altında Anayasa Mahkemesi tarafından verilebilir.",
+   "Parti kapatma davası açma yetkisi Yargıtay Cumhuriyet Başsavcısına aittir.",
+   "Kapatılan partinin mal varlığı devlete intikal eder."
+  ]
+ },
+ {
+  "id": "m76",
+  "no": 76,
+  "baslik": "Yerel Yönetimler",
+  "kisim": "yerel",
+  "ozet": "Belediye başkanları partisiz aday olur ve en fazla iki kez seçilir; imar affı ve kişiye özel imar değişikliği yasaktır.",
+  "aciklama": "Mahallendeki imar planı değişmeden önce gerekçesini görür, görüşünü bildirirsin.",
+  "metin": [
+   "Yerel yönetimler; il, ilçe ve büyükşehir belediyeleri ile köylerden oluşur.",
+   "Yerel yönetimler, idari ve mali özerkliğe sahiptir. Görev ve yetkileri, merkezi idarenin görevlerine halel gelmeksizin kanunla belirlenir. Özerkliklerine saygı gösterilmesi zorunludur.",
+   "Yerel yönetimlerin karar alma süreçleri katılımcılık ve şeffaflık ilkelerine uygun olarak yürütülür.",
+   "Belediye başkanları, görevlerinin tarafsızlığını sağlamak amacıyla siyasi parti üyesi olamaz ve siyasi parti adına aday gösterilemezler. Bağımsız olarak aday olurlar. Seçim çevresindeki seçmen sayısıyla orantılı, makul ve kanunla belirlenmiş asgari sayıda doğrulanmış seçmen imzasını toplayan her bağımsız aday asıl seçime katılabilir. Aday sayısı ilk üç kişiyle sınırlandırılamaz.",
+   "Yerel seçimlerde adayların kampanya finansmanı devlet bütçesinden adil, şeffaf ve eşit koşullarla, nüfus ölçeğine göre desteklenir. Madde 69’da öngörülen kampanya finansmanı ve şeffaflık hükümleri yerel seçimlerde de uygulanır.",
+   "Belediye başkanının görev süresi dört yıldır. Hiç kimse farklı belediyeler dahil toplam ikiden fazla belediye başkanlığı dönemine seçilemez. Kesinleşmiş seçimle kazanılan dönem, süresi tamamlanmasa ve seçimler yenilense dahi dönem olarak sayılır.",
+   "Belediye meclisleri daraltılmış seçim çevreleri esasına göre seçilir. Seçim çevreleri bağımsız ve tarafsız ölçütlerle belirlenir.",
+   "Belediyelerin bütçeleri, ihaleleri ve gerçekleşen harcamaları kalem kalem, dijital ortamda kamuoyuna açıklanır. Yerel yönetimlerin idari işlem ve eylemlerine karşı ücretsiz yerel kamu denetçiliği başvuru hakkı güvence altındadır. Usul ve kuruluş esasları kanunla düzenlenir.",
+   "Siyasi partiler bağımsız belediye başkanı adaylarına desteklerini kamuoyuna açık biçimde açıklayabilirler. Bu açık destek adayın bağımsız statüsünü ve tarafsız hizmet yükümlülüğünü değiştirmez. Siyasi partiler adaylara doğrudan veya dolaylı maddi ya da ayni kampanya desteği sağlayamaz, parti kaynaklarıyla kampanya yürütemezler. Gizli finansman yasaktır. Bu hükümler Bağımsız Seçim Kurulu tarafından denetlenir.",
+   "Belediye başkanları göreve başlarken Ek I’de yer alan belediye başkanı yeminini ederler.",
+   "Şehircilik ve imar planları, insan onuruna uygun, sağlıklı, güvenli, çevreye duyarlı ve erişilebilir yaşam çevreleri oluşturmak; afet ve deprem riskini azaltmak; yeşil alan, eğitim, sağlık, ulaşım, altyapı, sosyal ve kültürel donatı ihtiyaçlarını karşılamak amacıyla bütüncül ve bilimsel planlama esaslarına dayanır. Merkezi ve yerel idareler bu yükümlülüklere tabidir.",
+   "İmar planları ve değişiklikleri, nesnel bilimsel gerekçeleri, çevresel ve sosyal etkileri ve alternatifleriyle birlikte önceden kamuya açıklanır; ilgili meslek kuruluşlarının, sivil toplumun ve yöre halkının görüşleri alınır. Görüşler ve gerekçeli cevapları kamuya açıklanır. Danışma süreci karar vericilerin hukuki sorumluluğunu veya seçilmiş organların anayasal yetkisini ortadan kaldırmaz.",
+   "Merkezi hükümet veya yerel yönetimler kişiye, şirkete ya da çıkar grubuna özel rant sağlamak amacıyla plan değişikliği yapamaz. Plan değişiklikleri ancak kanunda öngörülen usule, bütüncül planlamanın nesnel gereklerine ve somut kamu yararına uygun olarak yapılabilir; gerekçeleri bağımsız yargı denetimine tabidir. İmar kararından doğan değer artışının adil bir payı kamuya kazandırılır ve ilgili bölgenin altyapı, yeşil alan ve sosyal donatı ihtiyaçlarına tahsis edilir; usul ve adil oranlar kanunla düzenlenir.",
+   "Toplu imar affı ve imar, yapı güvenliği veya çevreye aykırılıkları yalnızca belge, ödeme ya da idari kararla hukuka uygun sayan düzenlemeler yapılamaz. Giderilebilir aykırılıkları fiilen giderilmiş yahut hukuka uygun olduğu bağımsız teknik ve hukuki incelemeyle doğrulanmış yapılar, yürürlükteki tüm planlama, çevre, mülkiyet ve yapı güvenliği koşullarına uygun normal ruhsatlandırma usulünden yararlanabilir. Hukuka uygun kazanılmış haklar ve iyi niyetli kişilerin yargısal korunması saklıdır.",
+   "Görev süresinde bir siyasi partiye üye olan belediye başkanının görevi bağımsız yargının kesin kararıyla sona erer; partilerin Madde 76’da izin verilen açık siyasi destek beyanı başlı başına üyelik anlamına gelmez."
+  ]
+ },
+ {
+  "id": "m77",
+  "no": 77,
+  "baslik": "Merkezi İdarenin Denetimi",
+  "kisim": "yerel",
+  "ozet": "Seçilmiş belediye başkanını ancak yargı görevden alabilir; yerine kayyum atanamaz.",
+  "aciklama": "Oy verdiğin başkan görevden ayrılırsa yerine atanmış biri değil, seçilmiş meclis üyelerinden biri vekâlet eder.",
+  "metin": [
+   "Merkezi idare, yerel yönetimler üzerinde idari vesayet yetkisini, sadece hukuka uygunluğun sağlanması amacıyla ve kanunla belirlenen sınırlar içinde kullanır. Vesayet yetkisinin sınırları kesindir ve aşılamaz.",
+   "Seçilmiş belediye başkanı merkezi veya atanmış idari makamın kararıyla görevden alınamaz veya uzaklaştırılamaz. Kalıcı görevden alma ancak kanunda açıkça belirlenen hukuki nedenlerle bağımsız yargının kesin kararıyla mümkündür. Ciddi, somut ve ölçülü koruma ihtiyacı halinde geçici görevden uzaklaştırmaya yalnızca bağımsız hâkim karar verebilir; karar süreli ve düzenli yargısal incelemeye, etkili itiraz yoluna tabidir. Soruşturma tek başına görevden alma veya uzaklaştırma nedeni değildir.",
+   "Geçici engel ya da makam boşluğunda belediye meclisi, kendi halk tarafından seçilmiş üyeleri arasından bir vekil başkan seçer. Merkezi idare veya valilik kayyum atayamaz; belediye başkanlığı görevi atanmış idari makama devredilemez. Kalıcı boşluk halinde, olağan yerel seçime altı aydan fazla süre varsa ilgili belediyede en geç doksan gün içinde halk yeni başkanı seçer; altı ay veya daha az süre varsa meclisin seçtiği vekil kalan dönemi tamamlar. Ara seçimle seçilen belediye başkanının bu seçimi Madde 76’daki toplam dönem sınırlamasında sayılır."
+  ]
+ },
+ {
+  "id": "m78",
+  "no": 78,
+  "baslik": "Kamu Hizmetleri",
+  "kisim": "yerel",
+  "ozet": "Kamu hizmeti herkese eşit ve tarafsız sunulur; valiler seçilmiş yerel yönetimlerin yetkisine el koyamaz.",
+  "aciklama": "Bir memur, hangi partiye oy verdiğine göre işini hızlandıramaz veya geciktiremez.",
+  "metin": [
+   "Kamu hizmetleri, şeffaflık, eşitlik, tarafsızlık ve verimlilik ilkelerine uygun olarak yürütülür.",
+   "Kamu görevlileri, siyasi partilerle ilişkilerinde tarafsız olmak zorundadır. Tarafsızlık ilkesi mutlak olup, ihlali disiplin sorumluluğu gerektirir.",
+   "Valiler, liyakat esasına dayalı kariyer kamu yöneticileri arasından tarafsız Cumhurbaşkanı tarafından atanır. Merkezi devlet hizmetlerinin yürütülmesinden ve hukuka uygun koordinasyondan sorumludurlar. Valiler seçilmiş yerel yönetimlerin anayasal görev ve yetkilerine el koyamaz veya bu yetkileri devralamazlar.",
+   "Atanmış idari makamlar, seçilmiş kişilerin anayasal görev ve yetkileri bakımından onlara hiyerarşik emir veremez, bu yetkilere el koyamaz veya seçilmiş kişileri görevden alamaz. Kanunla belirlenmiş bağımsız yargısal denetim, mali denetim ve hukuki sorumluluk hükümleri saklıdır."
+  ]
+ },
+ {
+  "id": "m79",
+  "no": 79,
+  "baslik": "Acil Durum Yönetimi ve Yetki Paylaşımı",
+  "kisim": "yerel",
+  "ozet": "Afet ve salgın gibi krizleri merkezi hükümet belediyelerle birlikte yönetir; hak kısıtlamaları hemen Meclis’in onayına sunulur.",
+  "aciklama": "Deprem olduğunda belediyen, yerel ihtiyaca göre kendi inisiyatifiyle harekete geçebilir.",
+  "metin": [
+   "Ülke genelinde veya belirli bölgelerde doğal afetler, salgın hastalıklar, siber saldırılar veya benzeri geniş çaplı acil durumların ortaya çıkması halinde, kriz yönetimi merkezi hükümetin koordinasyonunda yürütülür.",
+   "Yerel yönetimlere, krizin doğasına ve yerel ihtiyaçlara göre bağımsız inisiyatif alma ve ek yetkiler kullanma hakkı tanınır.",
+   "Bu amaçla, ilgili bakanlıkların, yerel yönetim temsilcilerinin, sivil toplum kuruluşlarının ve uzmanların katılımıyla merkezi bir Acil Durum Koordinasyon Kurulu oluşturulur. Bu kurul, kriz yönetimi stratejilerini belirler ve uygulamaları denetler.",
+   "Kurulun aldığı kararlar ve faaliyet raporları, kamuoyuna şeffaf bir şekilde ve düzenli aralıklarla açıklanır. Acil durum ilanları ve bu dönemde alınan temel hak ve özgürlükleri kısıtlayıcı önlemler, derhal TBMM'nin onayına sunulur ve Meclis'in denetimine tabidir. Meclis onayı ve denetimi zorunludur.",
+   "Acil durum dönemlerinde temel hak ve özgürlüklere müdahale ancak kanunla, zorunlu, ölçülü ve orantılı şekilde yapılabilir. Madde 8’deki çekirdek haklar ve ifade özgürlüğüne ilişkin özel güvenceler hiçbir koşulda aşılamaz. Olağanüstü hal niteliğindeki tedbirler için Madde 46’daki süre, Meclis onayı ve bağımsız yargı denetimi şartları uygulanır. Acil durum yönetimi kanun hükmünde kararname çıkarma yetkisi vermez. Ekonomik krizler için Madde 38’de düzenlenen geçici ve hızlandırılmış yasama usulü saklıdır; bu madde OHAL ilanı için Madde 46’da öngörülen somut şartların yerine geçmez.",
+   "Yerel yönetimlere, acil durumlar için özel olarak belirlenmiş ek bütçe ve personel yetkileri tanınabilir."
+  ]
+ },
+ {
+  "id": "m80",
+  "no": 80,
+  "baslik": "Ekonomik Düzenin Esasları",
+  "kisim": "ekonomi",
+  "ozet": "Ekonomi serbest piyasaya dayanır; devlet tekelleri önler, kamu yararını ve doğayı korur.",
+  "aciklama": "Bir şirket piyasayı tek başına ele geçirip haksız rekabet yaratırsa devletin bunu önlemesi gerekir.",
+  "metin": [
+   "Türkiye Cumhuriyeti ekonomisi; insan onurunu, sosyal adaleti, çevreye duyarlılığı ve sürdürülebilir kalkınmayı esas alır. Bu esaslar, ekonomik düzenin temelini oluşturur.",
+   "Serbest piyasa esastır; ancak kamu yararı ve doğal kaynakların korunması amacıyla devlet düzenleyici ve denetleyici rol üstlenir.",
+   "Devlet, tekelleşmeyi ve haksız rekabeti önler; stratejik sektörlerde kamu çıkarını korur."
+  ]
+ },
+ {
+  "id": "m81",
+  "no": 81,
+  "baslik": "Bütçe İlkeleri",
+  "kisim": "ekonomi",
+  "ozet": "Bütçede en büyük iki pay eğitim ve sağlığa ayrılır; bu kural yalnızca olağanüstü hallerde esneyebilir.",
+  "aciklama": "Çocuğunun okuluna ve gittiğin hastaneye bütçede öncelik verilir.",
+  "metin": [
+   "Kamu bütçesi yıllık olarak hazırlanır ve TBMM tarafından onaylanır. TBMM onayı zorunludur.",
+   "Eğitim ve sağlık, olağanüstü haller dışında bütçeden en yüksek iki payı alır. Bu öncelik anayasal bir emirdir.",
+   "Bütçe hazırlanırken çevresel ve sosyal etki değerlendirmesi yapılması zorunludur.",
+   "Bütçe harcamaları şeffaftır; Sayıştay raporları kamuya açık yayımlanır.",
+   "Bütçenin zamanında kabul edilmemesi halinde Madde 41’de düzenlenen geçici bütçe ve TBMM seçiminin yenilenmesine ilişkin hükümler uygulanır."
+  ]
+ },
+ {
+  "id": "m82",
+  "no": 82,
+  "baslik": "Vergi Adaleti ve Şeffaflık",
+  "kisim": "ekonomi",
+  "ozet": "Vergi mali güce göre alınır, harcamadan alınan dolaylı vergilerin oranı zamanla azalır, çevreyi kirleten de vergilendirilir.",
+  "aciklama": "Market alışverişinde fiyatın içinde ödediğin dolaylı vergilerin oranı zamanla azalır.",
+  "metin": [
+   "Vergi yükü, mali güce göre adil biçimde dağıtılır; dolaylı vergilerin oranı zamanla azaltılır.",
+   "Vergi sistemi, çevre dostu üretim ve tüketimi teşvik eder; karbon salınımı ve çevre kirliliği vergilendirilir.",
+   "Kamu gelirleri ve vergi harcamaları düzenli olarak kamuya raporlanır. Vergi adaleti ve şeffaflık ilkesi mutlaktır."
+  ]
+ },
+ {
+  "id": "m83",
+  "no": 83,
+  "baslik": "Sosyal Devlet ve Gelir Dağılımı",
+  "kisim": "ekonomi",
+  "ozet": "Devlet yoksulluğu azaltır; asgari gelir güvencesi, emeklilik ve işsizlik sigortası korunur.",
+  "aciklama": "Gelirin kalmazsa asgari gelir güvencesi ve temel sosyal yardımlar anayasal güvence altındadır.",
+  "metin": [
+   "Devlet, yoksulluğun azaltılması ve sosyal adaletin sağlanması için aktif politika yürütür. Bu, devletin sosyal görevlerindendir.",
+   "Asgari gelir güvencesi ve temel sosyal yardım programları anayasal güvence altındadır.",
+   "Sosyal güvenlik sistemi kapsayıcıdır; emeklilik ve işsizlik sigortası hakları korunur."
+  ]
+ },
+ {
+  "id": "m84",
+  "no": 84,
+  "baslik": "Doğal Kaynaklar ve Kamu Mülkiyeti",
+  "kisim": "ekonomi",
+  "ozet": "Ülkenin en az yüzde 45’i tarım ve mera alanı olarak korunur; tarım ve su madenden önce gelir, yanan orman yeniden ormanlaştırılır.",
+  "aciklama": "Köyündeki su kaynağına zarar verecek bir madene izin verilemez.",
+  "metin": [
+   "Yer altı ve yer üstü kaynakları, kamu yararı gözetilerek devletin hüküm ve tasarrufu altındadır.",
+   "Doğal kaynakların işletilmesi, çevreye zarar verilmesini önleyecek ve ekosistemlerin devamlılığını sağlayacak şekilde düzenlenir. Yanan orman alanları hiçbir şart altında başka bir amaçla kullanılamaz; doğal ekosistemine uygun biçimde yeniden ormanlaştırılması zorunludur. Tarım arazileri ve meraların amacı dışında kullanılmaması esastır; istisna yalnızca üçüncü fıkrada belirtilen dar şartlara tabidir.",
+   "Tarım arazileri ve su kaynakları stratejik önemde kabul edilir. “Toprağın üstü, altından kıymetlidir” ilkesi gereğince tarım ve suyun korunması madencilik faaliyetleri dahil tüm üretim faaliyetlerinde önceliklidir. Tarım arazileri ve meraların amacı dışındaki kullanımına ancak daha az zararlı ve uygulanabilir bir alternatif bulunmadığının ve üstün kamu yararının somut, bilimsel verilerle açıkça kanıtlandığı istisnai durumlarda izin verilebilir. İzin kararı gerekçesi ve dayanaklarıyla birlikte yayımlanır; bağımsız yargı denetimine tabidir. Bu istisna yanan orman alanlarının korunmasına veya su kaynaklarının ve su kalitesinin korunmasına ilişkin güvenceleri zayıflatamaz. Su kaynaklarına ve su kalitesine zarar veren faaliyetlere izin verilemez. İstisnai izinler, aşağıdaki yüzde kırk beşlik alt sınırı, nitelikli tarım arazilerinin ve meraların korunması yükümlülüğünü veya Madde 28’deki orman ve doğal koruma güvencelerini zayıflatamaz.",
+   "Kamuya ait doğal kaynakların kaynağında mülkiyeti devredilemez. Özel kişilere ancak süresi belirli çıkarma veya işletme hakkı, şeffaf ve rekabetçi ihale ile kamu yararı ve çevresel güvence şartlarına tabi olarak verilebilir. İşletme hakkı mülkiyetin devri anlamına gelmez. Hukuka uygun çıkarılmış ürünün ticareti ayrı olarak kanunla düzenlenir.",
+   "Devlet, doğal kaynakların sürdürülebilir biçimde değerlendirilmesini, mümkün olan en yüksek katma değerin ülke içinde yaratılmasını ve kaynakların işlenmiş ürün olarak ekonomiye kazandırılmasını esas alır. Bu amaçla, uluslararası yükümlülüklerle uyumlu ve kamu yararına dayalı politikalar kanunla düzenlenir.",
+   "Tarım arazileri ile çayır ve mera alanlarının toplamı ülke karasal yüzölçümünün en az yüzde kırk beşi (%45) olarak korunur. Bu asgari oran Anayasanın yürürlüğe girmesiyle derhal bağlayıcıdır. Nitelikli tarım arazileri ve meralar, bu sayısal alt sınıra ulaşılmış veya sınır aşılmış olsa dahi, üçüncü fıkradaki dar ve denetlenebilir istisna dışında amacı dışında kullanılamaz. Tarım ve mera niteliği, bilimsel ve bağımsız envanter esaslarına göre belirlenir; yalnızca tapu, plan veya istatistiki sınıflandırma değişikliğiyle anayasal koruma bertaraf edilemez. Madde 28'deki şeffaf ölçüm ve denetim güvenceleri aynen geçerlidir."
+  ]
+ },
+ {
+  "id": "m85",
+  "no": 85,
+  "baslik": "Kamu Borçlanması ve Mali Disiplin",
+  "kisim": "ekonomi",
+  "ozet": "Devlet, gelecek kuşakların yükünü artırmamak ilkesiyle borçlanır ve borcunu düzenli olarak açıklar.",
+  "aciklama": "Bugün alınan borcun yükü çocuklarına bırakılmamalıdır; borcun ne kadar olduğunu da görebilirsin.",
+  "metin": [
+   "Kamu borçlanması; uzun vadeli sürdürülebilirlik ve gelecek nesillerin yükünü artırmama ilkesiyle sınırlandırılır. Bu ilke, mali disiplinin temelidir.",
+   "Borçlanma süreçleri ve borç stoku düzenli olarak kamuya açıklanır.",
+   "Stratejik kamu varlıklarının teminat gösterilmesi TBMM onayına tabidir."
+  ]
+ },
+ {
+  "id": "m86",
+  "no": 86,
+  "baslik": "Bağımsız Mali Denetim",
+  "kisim": "ekonomi",
+  "ozet": "Kamu parasını Sayıştay ve diğer bağımsız kurumlar denetler; raporlar açıktır ve Meclis’te görüşülür.",
+  "aciklama": "Bir kamu şirketindeki denetim bulguları raporla açıklanır ve Meclis’te görüşülür.",
+  "metin": [
+   "Sayıştay ve diğer bağımsız denetim kurumları, Madde 68’de belirtilen kapsam ve yetkileri çerçevesinde kamu mali yönetimini, kamu iktisadi teşebbüslerini ve kamu kaynaklarını denetler.",
+   "Denetim raporları kamuya açık olur; bulgular TBMM’de görüşülür.",
+   "Denetim kurumları, yürütme ve yasamadan bağımsızdır; üyeleri Madde 67'deki genel esaslara göre nitelikli çoğunlukla seçilir. Bağımsızlıkları mutlaktır."
+  ]
+ },
+ {
+  "id": "m87",
+  "no": 87,
+  "baslik": "Anayasanın Ruhu ve Bağlayıcılığı",
+  "kisim": "diger",
+  "ozet": "İnsan onuru, laik ve demokratik hukuk devleti, eşitlik, temel hakların özü, serbest seçim ve bağımsız yargı hiçbir değişiklikle zayıflatılamaz.",
+  "aciklama": "Seçimleri kaldıracak veya yargıyı hükümete bağlayacak bir Anayasa değişikliği kabul edilemez.",
+  "metin": [
+   "İlk dört madde aynen saklıdır. Anayasanın değiştirilmesi teklif dahi edilemeyecek çekirdeği; insan onurunun dokunulmazlığı, demokratik ve laik hukuk devleti, kanun önünde eşitlik, temel hak ve özgürlüklerin özü ve Madde 8’deki çekirdek güvenceler, millet egemenliği ve serbest, dürüst, eşit ve dönemsel seçimler, siyasi çoğulculuk, kuvvetler ayrılığı ile yargının bağımsızlığı ve tarafsızlığıdır. Bu çekirdek doğrudan veya dolaylı biçimde ortadan kaldırılamaz, etkisizleştirilemez ya da zayıflatılamaz.",
+   "Özgürlüklerin geniş yorumu, tüm inançlara ve inançsızlığa eşit mesafe, çevreye ve gelecek nesillere saygı, devletin devamlılığı ve hukuka bağlı istikrarı, hesap verebilirlik ve şeffaflık Anayasanın uygulanması ve yorumlanmasında tüm organları bağlayan temel ilkelerdir. Bu ilkeler, birinci fıkradaki çekirdeğe aykırılık gösterilmeden tek başına anayasa değişikliğinin reddi veya temel haklara müdahale gerekçesi yapılamaz. Anayasada açıkça öngörülen özel çevre ve doğal kaynak koruma hükümleri, sayısal alt sınırlar ve ayrıca değiştirilemez olarak düzenlenen hükümler saklıdır.",
+   "Anayasa Mahkemesi, Madde 89 uyarınca anayasa değişikliği teklifinin yalnızca Madde 4, birinci fıkradaki belirli çekirdek güvenceler ve Anayasanın açıkça değiştirilemez kıldığı diğer hükümlerle uyumunu denetler. Ret kararı, ihlal edilen belirli hüküm ile ihlalin somut ve gerekçeli tespitine dayanır; mahkeme siyasi yerindelik değerlendirmesi yapamaz.",
+   "Anayasanın Başlangıç bölümü bu temel ilkelerin yorumunu tamamlar; temel hak ve özgürlüklerin sınırlandırılması için Anayasada öngörülmemiş yeni bir neden veya devlet organları için yeni bir yetki oluşturmaz."
+  ]
+ },
+ {
+  "id": "m88",
+  "no": 88,
+  "baslik": "Anayasanın Bağlayıcılığı ve Üstünlüğü",
+  "kisim": "diger",
+  "ozet": "Anayasa herkesi bağlar; Anayasa’ya aykırı kanun, bağımsız yargı denetimiyle iptal edilir.",
+  "aciklama": "Bir kanun Anayasa’daki hakkına aykırıysa, yargı yoluyla iptal edilebilir.",
+  "metin": [
+   "Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.",
+   "Kanunlar Anayasaya aykırı olamaz. Kanunların Anayasaya aykırılığı ve iptali, bu Anayasada belirlenen bağımsız yargısal denetim usulüyle tespit edilir."
+  ]
+ },
+ {
+  "id": "m89",
+  "no": 89,
+  "baslik": "Anayasa Değişikliği Teklifleri ve Usulü",
+  "kisim": "diger",
+  "ozet": "Anayasa’yı değiştirmek için Anayasa Mahkemesi’nin ön denetimi, Meclis’te en az 375 oy ve halk oylaması gerekir.",
+  "aciklama": "Anayasa’da yapılacak bir değişiklik, son olarak senin de oy vereceğin halk oylamasına sunulur.",
+  "metin": [
+   "Anayasa değişikliği teklifi, Meclis üye tam sayısının en az üçte biri tarafından yazılı olarak yapılır.",
+   "Teklifler kamu istişaresi ve TBMM görüşmesi başlamadan önce, Madde 87’nin üçüncü fıkrasındaki açık ve sınırlı değiştirilemez anayasal güvencelere uygunluk bakımından Anayasa Mahkemesinin ön denetimine tabi tutulur. Mahkeme en az on üyenin oyuyla, somut anayasal dayanağını açıklayarak teklifin bu çekirdeğe aykırı olduğunu tespit ederse teklif Meclis gündeminden düşer. Ön denetim ve ret kararı kesindir; siyasi yerindelik denetimi yapılamaz.",
+   "Ön denetimden geçen teklifler, Madde 90’da öngörülen en az doksan günlük kamu istişaresine açılır. İstişare sonrasında teklif esaslı biçimde değiştirilirse, değiştirilmiş metin TBMM oylamasından önce yeniden Anayasa Mahkemesi ön denetimine tabi tutulur. Anayasa değişikliği, TBMM üye tam sayısının dörtte üçüyle (500 üyede en az 375 oy) açık ve isim bazında kayıtlı oyla kabul edilir.",
+   "Meclis tarafından kabul edilen Anayasa değişikliği, Cumhurbaşkanı tarafından halkoyuna sunulur.",
+   "Halkoylamasında geçerli oyların salt çoğunluğu ile kabul edilir.",
+   "Referandum süreci Bağımsız Seçim Kurulu gözetiminde yürütülür."
+  ]
+ },
+ {
+  "id": "m90",
+  "no": 90,
+  "baslik": "Kamu İstişaresi",
+  "kisim": "diger",
+  "ozet": "Anayasa değişikliği teklifleri en az 90 gün halkın görüşüne açılır ve sonuçlar dikkate alınır.",
+  "aciklama": "Anayasa değişikliği önerisini okuyup en az 90 gün boyunca yazılı görüş gönderebilirsin.",
+  "metin": [
+   "Anayasa değişiklik teklifleri, Madde 89 uyarınca Anayasa Mahkemesi ön denetiminden geçtikten sonra ve TBMM’de oylamaya sunulmadan önce en az doksan gün kamu istişaresine açılır.",
+   "Bu süreçte sivil toplum kuruluşları, meslek örgütleri ve vatandaşlar yazılı görüş bildirebilir.",
+   "Kamu istişaresinin sonuçları Meclis raporuna eklenir. Kamu istişaresi zorunludur ve sonuçları dikkate alınmak zorundadır."
+  ]
+ },
+ {
+  "id": "m91",
+  "no": 91,
+  "baslik": "Geçiş Süreci",
+  "kisim": "diger",
+  "ozet": "Kanunlar iki yıl içinde bu Anayasa’ya uydurulur, yeni kurumlar bir yıl içinde kurulur.",
+  "aciklama": "Kira, iş ve ticaret kuralları bir günde ortadan kalkmaz; değiştirilene veya iptal edilene kadar geçerli kalır.",
+  "metin": [
+   "Bu Anayasa yürürlüğe girdiği tarihten itibaren en geç iki yıl içinde gerekli tüm uyum yasaları çıkarılır. Bu süre zarfında uyum sağlanması zorunludur.",
+   "Mevcut yasalar, bu Anayasa yürürlüğe girdikten sonra uyum yasalarıyla değiştirilinceye veya yetkili bağımsız yargı merciinin kararıyla iptal edilinceye kadar yürürlükte kalır.",
+   "Mevcut yasaların Anayasaya aykırılığı halinde, iptal bu Anayasada belirlenen yargısal denetim usulüyle karara bağlanır. Hak ihlali doğurma riski bulunan durumlarda hızlı ve etkili yargı denetimi sağlanır. İptal kararı olmaksızın kanunların kendiliğinden hükümsüz sayılması yoluna gidilemez.",
+   "Yeni kurumların (Bağımsız Denetim Kurulları, KVKK Otoritesi, Çevre Koruma Kurulu, Ombudsmanlık, İnanç Özgürlüğü ve Eşitlik Kurulu vb.) kurulması ve mevcut kurumların uyumu, yürürlüğe giriş tarihinden itibaren en geç bir yıl içinde tamamlanır.",
+   "Madde 28’de belirtilen yirmi yıllık orman ve karasal doğal koruma alanı hedefleri Anayasanın yürürlük tarihinde başlar; ilk yıl içinde bağımsız denetlenebilir başlangıç envanteri ve kamuya açık uygulama planı hazırlanır. Mevcut doğal alanların korunması ve Madde 84’teki yüzde kırk beşlik tarım ve mera alt sınırı yürürlük tarihi itibarıyla bağlayıcıdır. Uyum süresi bu güvenceleri ertelemez."
+  ]
+ },
+ {
+  "id": "m92",
+  "no": 92,
+  "baslik": "Geçici Kurallar",
+  "kisim": "diger",
+  "ozet": "Anayasa yürürlüğe girince en geç 120 gün içinde seçim yapılır; siyasetçilerin eski dönemleri dönem sınırına sayılır.",
+  "aciklama": "Yeni sisteme oy kullanacağın ilk genel seçimle geçilir; o güne kadar bugünkü yöneticiler yalnızca zorunlu işleri yürütür.",
+  "metin": [
+   "Anayasanın halkoylamasında kabul edilip Resmî Gazete’de yayımlanmasından itibaren en geç yüz yirmi gün içinde, bu Anayasanın öngördüğü 500 üyeli TBMM için ilk genel seçim yapılır. Bağımsız seçim idaresi seçim çevrelerini, ön seçimleri ve seçim altyapısını bu kesin takvime uygun olarak hazırlar. Seçim ancak Madde 46’da öngörülen fiili imkânsızlık şartları ve anayasal güvenceleriyle ertelenebilir. İlk seçimin sonuçlarının ilanı ve yeni TBMM’nin ilk toplantısı Madde 31’deki kesin takvime tabidir.",
+   "Temel haklar, hak sınırlamalarına ilişkin güvenceler, bağımsız yargı ve anayasal denetim hükümleri yürürlük tarihinde derhal uygulanır. Mevcut Cumhurbaşkanı, TBMM ve mevcut yürütme makamları, yeni seçilen TBMM ve bu Anayasa uyarınca kurulan hükümet göreve başlayıncaya kadar yalnızca kamu hizmetlerinin kesintisiz sürdürülmesi, seçimlerin hazırlanması ve zorunlu geçiş işlemleri için geçici görev yapar. Yeni kalıcı atamalar, yeni uzun vadeli siyasi ya da mali taahhütler ve kanun hükmünde kararname çıkarma yetkileri yoktur. Mevcut TBMM uyum, seçim hazırlıkları ve zorunlu kamu hizmetlerinin devamı için gereken kanunları bu Anayasadaki hak ve denetim kurallarına uygun olarak kabul edebilir; mevcut Meclisin üye tam sayısı esas alınarak öngörülen nitelikli oranlar uygulanır. Yeni Meclisin ilk toplantısında Madde 43 ve 44’teki seçim ve hükümet kurma takvimi başlar; o andan itibaren yeni parlamenter sistemin 500 üyeli Meclise özgü hükümleri uygulanır.",
+   "Mevcut yerel yönetimler olağan yerel seçimlere kadar, bu Anayasanın kamu denetimi ve temel hak hükümlerine tabi olarak görevlerini sürdürür. Mevcut anayasal kurumların görevleri (MGK, Sayıştay, YSK ve diğer kurumlar), Anayasanın öngördüğü yeni yapılar en geç Madde 91’deki sürede kuruluncaya kadar, bu Anayasaya aykırı yeni yetki kullanılmaksızın devam eder; bağımsız yargı ve seçim denetiminde boşluk oluşturulamaz.",
+   "Bu Anayasanın yürürlüğe girmesinden önce kesinleşmiş Cumhurbaşkanlığı, milletvekilliği, belediye başkanlığı ve siyasi parti genel başkanlığı seçimleri dahil olmak üzere anayasal dönem sınırına tabi tüm makamların geçmiş seçim dönemleri toplam dönem hesabına dahil edilir. Dönemin tamamlanmamış olması bu hesabı değiştirmez. Bu Anayasanın yürürlüğe girmesi, sistemin değişmesi, makamın adının veya yetkisinin değişmesi ya da geçiş süreci yeni seçim hakkı doğurmaz. Yeni adaylık ve dönem sınırı hükümleri sonraki adaylıklarda uygulanır."
+  ]
+ },
+ {
+  "id": "m93",
+  "no": 93,
+  "baslik": "Uluslararası Yükümlülükler",
+  "kisim": "diger",
+  "ozet": "Türkiye’nin taraf olduğu uluslararası anlaşmalar geçerli kalır; Anayasa değişiklikleri insan hakları sözleşmelerindeki güvenceleri ihlal edemez.",
+  "aciklama": "Türkiye’nin insan hakları sözleşmelerinden doğan haklarını yeni Anayasa’da da kullanmaya devam edersin.",
+  "metin": [
+   "Bu Anayasa yürürlüğe girdiğinde, Türkiye’nin taraf olduğu uluslararası anlaşmalar geçerliliğini korur.",
+   "Anayasa değişiklikleri, Türkiye’nin taraf olduğu uluslararası insan hakları sözleşmelerindeki güvenceleri ihlal edemez. Anayasanın üstünlüğü ve daha güçlü insan hakkı koruması saklıdır. Temel hak sözleşmelerinin kanunlarla ilişkisi ve bu sözleşmelerden çekilme Madde 39’a tabidir."
+  ]
+ },
+ {
+  "id": "m94",
+  "no": 94,
+  "baslik": "Anayasanın Yürürlüğe Girişi",
+  "kisim": "diger",
+  "ozet": "Anayasa, halk oylamasında kabul edilip Resmî Gazete’de yayımlanınca yürürlüğe girer ve 1982 Anayasası sona erer.",
+  "aciklama": "Bu metin, sen ve diğer seçmenler halk oylamasında onaylamadan yürürlüğe girmez.",
+  "metin": [
+   "Bu Anayasa, halkoylamasında kabul edilip Resmî Gazete’de yayımlandığı tarihte yürürlüğe girer.",
+   "Yürürlüğe girişle birlikte 1982 Anayasası yürürlükten kalkar ve yeni Anayasa ülkenin tek ve üstün hukuk normu haline gelir. Madde 91 ve 92’de açıkça belirtilen sınırlı geçiş görevleri ve uyum hükümleri, eski Anayasanın genel olarak yürürlükte kalması veya kaldırılmış yetkilerin kullanılması anlamına gelmez."
+  ]
+ },
+ {
+  "id": "m95",
+  "no": 95,
+  "baslik": "Kurucu Hüküm",
+  "kisim": "diger",
+  "ozet": "Bu Anayasa milletin özgür iradesinin ürünüdür; bütün kamu görevlileri ona bağlı kalmak zorundadır.",
+  "aciklama": "Karşına çıkan her kamu görevlisi, yaptığı işte Anayasa’ya bağlı kalmak zorundadır.",
+  "metin": [
+   "Bu Anayasa, Türk Milleti’nin hür iradesiyle kabul ettiği kurucu belgedir.",
+   "Bütün kamu kurumları ve görevlileri bu Anayasa’ya sadakatle bağlıdır. Bu sadakat, Anayasal bir yükümlülüktür ve ihlali kabul edilemez."
+  ]
+ }
+]
